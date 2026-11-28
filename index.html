@@ -1,0 +1,2349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PISA English CBA &amp; Rasch Psychometrics Lab — Unit 6: Festival (Grade 8 Bilingual)</title>
+<style>
+  :root {
+    --navy: #141E3C;
+    --navy-soft: #1E2D58;
+    --sapphire: #1D4ED8;
+    --sapphire-light: #EFF6FF;
+    --amber: #B45309;
+    --amber-light: #FEF3C7;
+    --teal: #0F766E;
+    --teal-light: #CCFBF1;
+    --purple: #6D28D9;
+    --purple-light: #EDE9FE;
+    --crimson: #B91C1C;
+    --crimson-light: #FEE2E2;
+    --bg: #F2F5FA;
+    --card: #FFFFFF;
+    --text: #1E293B;
+    --muted: #475569;
+    --border: #CBD5E1;
+    --radius: 12px;
+    --shadow: 0 4px 18px rgba(20, 30, 60, 0.08);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Times New Roman", "Liberation Serif", Georgia, serif;
+    line-height: 1.56;
+    font-size: 16px;
+  }
+  a { color: var(--sapphire); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  button, input, select, textarea {
+    font-family: "Times New Roman", "Liberation Serif", Georgia, serif;
+  }
+  .hidden { display: none !important; }
+
+  /* Sticky Academic Header Bar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--navy);
+    color: #FFFFFF;
+    padding: 10px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 3px solid var(--amber);
+    box-shadow: 0 2px 10px rgba(20, 30, 60, 0.25);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand-badge {
+    background: var(--amber);
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-transform: uppercase;
+  }
+  .brand-title {
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 0.01em;
+  }
+  .brand-sub {
+    font-size: 12px;
+    color: #CBD5E1;
+  }
+  .topbar-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #FFFFFF;
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: bold;
+  }
+  .pill.warn { background: #991B1B; border-color: #FCA5A5; }
+
+  .btn {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 14.5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: translateY(0); }
+  .btn-primary { background: var(--sapphire); color: #FFFFFF; }
+  .btn-primary:hover { background: #1E40AF; }
+  .btn-amber { background: var(--amber); color: #FFFFFF; }
+  .btn-amber:hover { background: #92400E; }
+  .btn-teal { background: var(--teal); color: #FFFFFF; }
+  .btn-teal:hover { background: #115E59; }
+  .btn-outline {
+    background: #FFFFFF;
+    color: var(--navy);
+    border: 1.5px solid var(--border);
+  }
+  .btn-outline:hover { background: var(--bg); }
+  .btn-ghost {
+    background: rgba(255, 255, 255, 0.14);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+  }
+  .btn-ghost:hover { background: rgba(255, 255, 255, 0.24); }
+  .btn-sm { padding: 5px 10px; font-size: 13px; }
+
+  /* Layout */
+  .container {
+    max-width: 1220px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+  }
+  .card {
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid #E2E8F0;
+    padding: 22px;
+    margin-bottom: 18px;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #1E3A8A 62%, #0F766E 100%);
+    color: #FFFFFF;
+    border-radius: 16px;
+    padding: 28px 26px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 26px rgba(20, 30, 60, 0.22);
+    border-left: 6px solid var(--amber);
+  }
+  .hero h1 {
+    margin: 6px 0 8px;
+    font-size: clamp(22px, 3vw, 29px);
+    line-height: 1.22;
+  }
+  .hero p {
+    margin: 0 0 14px;
+    color: #E2E8F0;
+    font-size: 16px;
+    max-width: 860px;
+  }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 12.5px;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.26);
+  }
+  .tag-light {
+    background: var(--sapphire-light);
+    color: var(--sapphire);
+    border: 1px solid #BFDBFE;
+  }
+  .tag-amber {
+    background: var(--amber-light);
+    color: var(--amber);
+    border: 1px solid #FDE68A;
+  }
+  .tag-teal {
+    background: var(--teal-light);
+    color: var(--teal);
+    border: 1px solid #99F6E4;
+  }
+  .tag-purple {
+    background: var(--purple-light);
+    color: var(--purple);
+    border: 1px solid #C4B5FD;
+  }
+
+  /* Grids */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (max-width: 860px) {
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    .split-exam { grid-template-columns: 1fr !important; }
+  }
+
+  /* Forms */
+  .field label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    color: var(--navy);
+    margin-bottom: 5px;
+  }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    font-size: 15px;
+    color: var(--text);
+    background: #FFFFFF;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none;
+    border-color: var(--sapphire);
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+  }
+
+  /* Unit Navigation Tabs */
+  .unit-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .unit-tab {
+    flex: 1 1 190px;
+    text-align: left;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1.5px solid var(--border);
+    background: #FFFFFF;
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .unit-tab:hover { border-color: var(--sapphire); background: #F8FAFC; }
+  .unit-tab.active {
+    background: var(--navy);
+    color: #FFFFFF;
+    border-color: var(--navy);
+    box-shadow: 0 4px 12px rgba(20, 30, 60, 0.18);
+  }
+  .unit-tab .ut-kicker {
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    opacity: 0.85;
+  }
+  .unit-tab .ut-name {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 2px;
+  }
+  .unit-tab .ut-prog {
+    font-size: 12px;
+    margin-top: 3px;
+    opacity: 0.9;
+  }
+
+  /* Split-Pane PISA CBA Layout */
+  .split-exam {
+    display: grid;
+    grid-template-columns: 1.05fr 1.15fr;
+    gap: 18px;
+    align-items: start;
+  }
+  .stimulus-pane {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-top: 4px solid var(--sapphire);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+  }
+  .question-pane {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-top: 4px solid var(--amber);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+  }
+
+  /* Source Cards inside Stimulus Pane */
+  .source-card {
+    background: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid var(--navy);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin: 12px 0;
+    font-size: 14.5px;
+  }
+  .source-card.teal { border-left-color: var(--teal); background: #F0FDFA; }
+  .source-card.amber { border-left-color: var(--amber); background: #FFFBEB; }
+  .source-label {
+    font-size: 11.5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .svg-box {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 12px 0;
+    text-align: center;
+  }
+  .svg-box svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+  .svg-caption {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: 6px;
+  }
+
+  /* Question Blocks */
+  .q-block {
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 14px;
+    background: #FCFDFE;
+  }
+  .q-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+  .q-num {
+    font-weight: bold;
+    color: var(--navy);
+    font-size: 15px;
+  }
+  .q-meta {
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--bg);
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid #E2E8F0;
+  }
+  .q-prompt {
+    margin: 0 0 10px;
+    font-size: 15.5px;
+    color: var(--text);
+  }
+  .th-hint {
+    color: var(--muted);
+    font-size: 13.5px;
+    display: block;
+    margin-top: 4px;
+  }
+  .opt-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .opt-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    border: 1.5px solid #E2E8F0;
+    background: #FFFFFF;
+    cursor: pointer;
+    transition: border-color 0.12s ease, background 0.12s ease;
+    font-size: 14.5px;
+  }
+  .opt-item:hover { border-color: var(--sapphire); background: #F8FAFF; }
+  .opt-item.selected {
+    border-color: var(--sapphire);
+    background: var(--sapphire-light);
+    font-weight: bold;
+  }
+  .opt-item input { margin-top: 3px; accent-color: var(--sapphire); }
+
+  /* Interactive PCM Classifier Rows */
+  .sort-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 11px;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    background: #FFFFFF;
+    margin-bottom: 8px;
+    font-size: 14.5px;
+  }
+  .sort-row select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1.5px solid var(--border);
+    font-size: 14px;
+    min-width: 210px;
+    max-width: 100%;
+    background: #FFFFFF;
+  }
+
+  /* Glossary & Modals */
+  .gloss-term {
+    border-bottom: 1.5px dashed var(--sapphire);
+    color: var(--sapphire);
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0 2px;
+  }
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 30, 60, 0.45);
+    z-index: 60;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .drawer {
+    width: min(440px, 94vw);
+    height: 100%;
+    background: #FFFFFF;
+    padding: 22px;
+    overflow-y: auto;
+    box-shadow: -6px 0 24px rgba(0, 0, 0, 0.2);
+  }
+  .gloss-card {
+    border-left: 4px solid var(--sapphire);
+    background: var(--bg);
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 30, 60, 0.55);
+    z-index: 70;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal {
+    background: #FFFFFF;
+    border-radius: 14px;
+    max-width: 520px;
+    width: 100%;
+    padding: 22px;
+    box-shadow: 0 12px 34px rgba(20, 30, 60, 0.3);
+    border-top: 5px solid var(--amber);
+  }
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 80;
+    background: var(--navy);
+    color: #FFFFFF;
+    padding: 11px 16px;
+    border-radius: 10px;
+    border-left: 4px solid var(--amber);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    font-size: 14.5px;
+    max-width: 360px;
+  }
+
+  /* Report Card */
+  .report-header {
+    background: var(--navy);
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 18px 22px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 4px solid var(--amber);
+    margin-bottom: 16px;
+  }
+  .kpi-box {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-top: 4px solid var(--sapphire);
+    border-radius: 10px;
+    padding: 12px 14px;
+    text-align: center;
+  }
+  .kpi-box.amber { border-top-color: var(--amber); }
+  .kpi-box.teal { border-top-color: var(--teal); }
+  .kpi-box.purple { border-top-color: var(--purple); }
+  .kpi-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    font-weight: bold;
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--navy);
+    margin: 4px 0 2px;
+  }
+  .kpi-sub { font-size: 12.5px; color: var(--muted); }
+
+  table.acad {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin: 10px 0;
+  }
+  table.acad th {
+    background: var(--navy);
+    color: #FFFFFF;
+    text-align: left;
+    padding: 8px 10px;
+    font-weight: bold;
+  }
+  table.acad td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #E2E8F0;
+    vertical-align: top;
+  }
+  table.acad tr:nth-child(even) td { background: #F8FAFC; }
+
+  .feedback-box {
+    border-left: 5px solid var(--teal);
+    background: #F0FDFA;
+    padding: 14px 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+  }
+  .fixes-box {
+    border-left: 5px solid var(--amber);
+    background: #FFFBEB;
+    padding: 14px 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+  }
+  .mod-panel {
+    border: 1.5px dashed var(--sapphire);
+    background: #F8FAFF;
+    border-radius: 10px;
+    padding: 16px;
+    margin-top: 14px;
+  }
+
+  @media print {
+    .topbar, .no-print { display: none !important; }
+    body { background: #FFFFFF; font-size: 13px; }
+    .container { max-width: 100%; margin: 0; padding: 0; }
+    .card { box-shadow: none; border: 1px solid #CBD5E1; page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-badge">PISA 2025 · G8</span>
+    <div>
+      <div class="brand-title">Unit 6: Festival — PISA English CBA &amp; Rasch Psychometrics Lab</div>
+      <div class="brand-sub">English 4 (E22102) · Smart World 2 · Thailand Bilingual Programme (Grade 8 / M.2)</div>
+    </div>
+  </div>
+  <div class="topbar-controls">
+    <span id="timerPill" class="pill hidden">⏱ 45:00</span>
+    <span id="integrityPill" class="pill hidden">🛡 Integrity: 0 Flags</span>
+    <button id="btnGlossary" type="button" class="btn btn-ghost btn-sm">📖 EN/TH Grammar Glossary</button>
+    <button id="btnFullscreen" type="button" class="btn btn-ghost btn-sm">⛶ Fullscreen</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- ========================================================= -->
+  <!-- VIEW 1: CANDIDATE START & BLUEPRINT                       -->
+  <!-- ========================================================= -->
+  <section id="viewStart">
+    <div class="hero">
+      <div class="brand-sub" style="text-transform:uppercase;letter-spacing:0.08em;color:#FDE68A;">
+        English 4 (E22102) · Smart World 2 · Grade 8 Thai Bilingual Assessment
+      </div>
+      <h1>Unit 6: Festival — PISA English Literacy &amp; Rasch Assessment</h1>
+      <p>
+        Apply your mastery of <strong>Articles (a, an, the, Ø)</strong>, <strong>Comparative &amp; Superlative Adjectives</strong>,
+        <strong>WH-Questions</strong>, and <strong>Cultural Mediation</strong> across authentic Thai and global festival scenarios.
+        Scored live with a <strong>Joint Dichotomous + Partial Credit Rasch MLE &amp; CRISP-AI Engine</strong> aligned to OECD PISA Reading Literacy and PISA 2025 Foreign Language Assessment (CEFR) KPIs.
+      </p>
+      <div class="tag-row">
+        <span class="tag">⏱ 45 Minutes</span>
+        <span class="tag">📊 4 PISA Units · 30 Marks</span>
+        <span class="tag">📐 Dichotomous Rasch + PCM (0–3)</span>
+        <span class="tag">🎯 PISA Level 1a–5 &amp; CEFR A2–C1</span>
+        <span class="tag">🇹🇭 EN/TH Bilingual Scaffolding</span>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2 style="margin-top:0;color:var(--navy);">Candidate Registration (ข้อมูลผู้เข้าสอบ)</h2>
+        <div class="field" style="margin-bottom:12px;">
+          <label for="inpName">Student Full Name &amp; Nickname (ชื่อ–นามสกุล / ชื่อเล่น)</label>
+          <input id="inpName" type="text" value="Pawin" placeholder="e.g., Pawin">
+        </div>
+        <div class="grid-2" style="margin-bottom:12px;">
+          <div class="field">
+            <label for="inpId">Student ID / No. (รหัสนักเรียน / เลขที่)</label>
+            <input id="inpId" type="text" placeholder="e.g., E22102-G8">
+          </div>
+          <div class="field">
+            <label for="inpClass">Course &amp; Level (รายวิชา / ระดับชั้น)</label>
+            <input id="inpClass" type="text" value="Grade 8 (M.2) · English 4 (E22102)">
+          </div>
+        </div>
+        <div style="background:var(--amber-light);border-left:4px solid var(--amber);padding:10px 12px;border-radius:8px;font-size:14px;margin-bottom:16px;">
+          <strong>Proctoring Notice:</strong> Leaving this tab or pasting external text into Unit 4 is logged by the Integrity Monitor. Click <em>Start Proctored Exam</em> to begin the 45-minute countdown.
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <button id="btnStartExam" type="button" class="btn btn-primary">▶ Start Proctored Exam</button>
+          <button id="btnLoadDemo" type="button" class="btn btn-amber">⚡ Load Sample Pawin Attempt &amp; View Report</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top:0;color:var(--navy);">PISA KPI &amp; Rasch Assessment Blueprint</h2>
+        <table class="acad">
+          <thead>
+            <tr>
+              <th>Unit</th>
+              <th>Unit 6 Focus &amp; PISA KPI</th>
+              <th>Marks</th>
+              <th>Rasch δ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Loy Krathong Editor</strong><br><span style="color:var(--muted);font-size:12px;">Mixed Single Text</span></td>
+              <td>Articles (a/an/the/Ø) · Locate Info</td>
+              <td>6</td>
+              <td>&minus;1.40 to &minus;0.20</td>
+            </tr>
+            <tr>
+              <td><strong>2. Festival Showdown</strong><br><span style="color:var(--muted);font-size:12px;">Matrix + 2 Reviews</span></td>
+              <td>Comparatives &amp; Superlatives · Understand</td>
+              <td>6</td>
+              <td>&minus;0.30 to +0.60</td>
+            </tr>
+            <tr>
+              <td><strong>3. Yi Peng Press Brief</strong><br><span style="color:var(--muted);font-size:12px;">Multi-Source Digital</span></td>
+              <td>WH-Questions &amp; Auxiliaries · Evaluate</td>
+              <td>8</td>
+              <td>+0.20 to +1.20</td>
+            </tr>
+            <tr>
+              <td><strong>4. Mediation Synthesis</strong><br><span style="color:var(--muted);font-size:12px;">PISA FLA Writing</span></td>
+              <td>Integrated Grammar + Inquiry · Create</td>
+              <td>10</td>
+              <td>+0.55 to +1.60</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-size:12.5px;color:var(--muted);margin:8px 0 0;">
+          Aligned to Unit 6: Festival (Smart World 2, E22102),
+          <a href="https://www.oecd.org/en/publications/how-does-pisa-define-and-measure-reading-literacy_efc4d0fe-en.html" target="_blank" rel="noopener">OECD PISA Reading Literacy</a>,
+          <a href="https://www.oecd.org/en/topics/sub-issues/foreign-language-learning/pisa-2025-foreign-language-assessment.html" target="_blank" rel="noopener">PISA 2025 FLA (CEFR)</a>, and
+          <a href="https://pisathailand.ipst.ac.th/news-23/" target="_blank" rel="noopener">PISA Thailand (IPST)</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 2: ACTIVE SPLIT-PANE PISA EXAM INTERFACE             -->
+  <!-- ========================================================= -->
+  <section id="viewExam" class="hidden">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
+      <div>
+        <strong id="examCandidateLabel" style="color:var(--navy);font-size:16px;">Candidate: —</strong>
+        <span style="color:var(--muted);font-size:14px;margin-left:10px;" id="overallProgressText">Progress: 0 / 14 tasks active</span>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button id="btnToggleThai" type="button" class="btn btn-outline btn-sm">🇹🇭 Toggle Thai Scaffolds: ON</button>
+        <button id="btnSubmitExam" type="button" class="btn btn-teal btn-sm">✔ Submit &amp; Generate Rasch Report</button>
+      </div>
+    </div>
+
+    <div class="unit-tabs" id="unitTabs">
+      <button type="button" class="unit-tab active" data-unit="1">
+        <div class="ut-kicker">Unit 1 · 6 Marks · Articles</div>
+        <div class="ut-name">Loy Krathong Editor</div>
+        <div class="ut-prog" id="progU1">0 / 5 answered</div>
+      </button>
+      <button type="button" class="unit-tab" data-unit="2">
+        <div class="ut-kicker">Unit 2 · 6 Marks · Comparisons</div>
+        <div class="ut-name">Festival Showdown</div>
+        <div class="ut-prog" id="progU2">0 / 4 answered</div>
+      </button>
+      <button type="button" class="unit-tab" data-unit="3">
+        <div class="ut-kicker">Unit 3 · 8 Marks · WH-Questions</div>
+        <div class="ut-name">Yi Peng Press Brief</div>
+        <div class="ut-prog" id="progU3">0 / 4 answered</div>
+      </button>
+      <button type="button" class="unit-tab" data-unit="4">
+        <div class="ut-kicker">Unit 4 · 10 Marks · Synthesis</div>
+        <div class="ut-name">Cultural Mediation</div>
+        <div class="ut-prog" id="progU4">0 words · Profile 0/3</div>
+      </button>
+    </div>
+
+    <!-- ================= UNIT 1 ================= -->
+    <div id="unitPanel1" class="split-exam">
+      <div class="stimulus-pane">
+        <span class="tag tag-light">PISA Unit 1 · Locate Info &amp; Understand · Mixed Text</span>
+        <h2 style="margin:8px 0 6px;color:var(--navy);">Editing the Chao Phraya Loy Krathong Guidebook</h2>
+        <p style="margin-top:0;">
+          You are helping edit an English festival guidebook for international visitors in Thailand. Read the official poster and the draft student blog carefully, watching for
+          <span class="gloss-term" data-term="articles">article rules</span> and
+          <span class="gloss-term" data-term="zero_article">zero article (Ø)</span> traps.
+        </p>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 420 155" width="420" height="155" aria-label="Chao Phraya Loy Krathong Night Scene">
+            <defs>
+              <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#141E3C"/>
+                <stop offset="65%" stop-color="#1E3A8A"/>
+                <stop offset="100%" stop-color="#0F766E"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="420" height="155" rx="8" fill="url(#nightSky)"/>
+            <!-- Full Moon -->
+            <circle cx="355" cy="36" r="20" fill="#FEF3C7" opacity="0.95"/>
+            <circle cx="355" cy="36" r="27" fill="#FDE68A" opacity="0.22"/>
+            <!-- Sky Lanterns -->
+            <rect x="65" y="22" width="11" height="15" rx="3" fill="#F59E0B" opacity="0.9"/>
+            <rect x="128" y="34" width="9" height="12" rx="3" fill="#FBBF24" opacity="0.85"/>
+            <rect x="248" y="18" width="12" height="16" rx="3" fill="#F59E0B" opacity="0.9"/>
+            <!-- River Water -->
+            <rect x="0" y="102" width="420" height="53" fill="#0B2545" opacity="0.78"/>
+            <line x1="25" y1="120" x2="110" y2="120" stroke="#93C5FD" stroke-width="1.2" opacity="0.4"/>
+            <line x1="260" y1="136" x2="380" y2="136" stroke="#FDE68A" stroke-width="1.2" opacity="0.45"/>
+            <!-- Floating Krathongs -->
+            <ellipse cx="145" cy="126" rx="22" ry="7" fill="#0F766E"/>
+            <polygon points="130,124 145,109 160,124" fill="#F59E0B"/>
+            <circle cx="145" cy="105" r="3.5" fill="#FEF08A"/>
+            <ellipse cx="235" cy="134" rx="18" ry="6" fill="#10B981"/>
+            <polygon points="223,132 235,120 247,132" fill="#FBBF24"/>
+            <circle cx="235" cy="116" r="3" fill="#FEF08A"/>
+            <!-- Poster Banner Text -->
+            <text x="16" y="70" font-size="15" font-weight="bold" fill="#FFFFFF">CHAO PHRAYA LOY KRATHONG</text>
+            <text x="16" y="88" font-size="11.5" fill="#FDE68A">Parade: 7:00 PM · Volunteers: 6:00 PM (1 hr early)</text>
+          </svg>
+          <div class="svg-caption">Source A: Official Riverside Event Poster — Chao Phraya River, Thailand.</div>
+        </div>
+
+        <div class="source-card">
+          <div class="source-label">Source B · Draft Student Blog (Needs Editing)</div>
+          <p style="margin:4px 0;">
+            "Last night I visited <strong>the Loy Krathong</strong> with my family. First, we bought <strong>a</strong> banana-leaf krathong at the pier. Ten minutes later, we floated <strong>___</strong> krathong on <strong>___</strong> Chao Phraya River. Every student volunteer wears <strong>[a/an]</strong> uniform and arrives <strong>[a/an]</strong> hour before the ceremony. My sister carried <em>krathong</em> home, and we watched <em>a amazing</em> dragon dance under <em>a</em> full moon!"
+          </p>
+        </div>
+      </div>
+
+      <div class="question-pane">
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q1.1 (1 Mark)</span>
+            <span class="q-meta">Locate Info · Articles · δ = &minus;1.40</span>
+          </div>
+          <p class="q-prompt">
+            Using Source A, complete the guidebook announcement: <em>"___ parade starts at 7:00 PM under ___ full moon."</em>
+            <span class="th-hint">เลือกคำนำหน้านาม (article) ที่ถูกต้องสำหรับขบวนแห่ที่ระบุเวลาชัดเจนและพระจันทร์เต็มดวงซึ่งมีเพียงหนึ่งเดียว</span>
+          </p>
+          <div class="opt-list" data-qid="q1_1">
+            <label class="opt-item"><input type="radio" name="q1_1" value="A"> A. A / a</label>
+            <label class="opt-item"><input type="radio" name="q1_1" value="B"> B. The / the</label>
+            <label class="opt-item"><input type="radio" name="q1_1" value="C"> C. Ø (no article) / a</label>
+            <label class="opt-item"><input type="radio" name="q1_1" value="D"> D. An / the</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q1.2 (1 Mark)</span>
+            <span class="q-meta">Understand · First → Second Mention · δ = &minus;1.05</span>
+          </div>
+          <p class="q-prompt">
+            In Source B: <em>"First, we bought <strong>a</strong> banana-leaf krathong... Ten minutes later, we floated <strong>___</strong> krathong on <strong>___</strong> Chao Phraya River."</em> Which pair is accurate?
+            <span class="th-hint">การกล่าวถึงคำนามซ้ำเป็นครั้งที่สองและชื่อแม่น้ำเฉพาะควรใช้ article ใด?</span>
+          </p>
+          <div class="opt-list" data-qid="q1_2">
+            <label class="opt-item"><input type="radio" name="q1_2" value="A"> A. a / a</label>
+            <label class="opt-item"><input type="radio" name="q1_2" value="B"> B. Ø / Ø</label>
+            <label class="opt-item"><input type="radio" name="q1_2" value="C"> C. the / the</label>
+            <label class="opt-item"><input type="radio" name="q1_2" value="D"> D. an / the</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q1.3 (1 Mark)</span>
+            <span class="q-meta">Apply · Sound Rule · δ = &minus;0.70</span>
+          </div>
+          <p class="q-prompt">
+            Which edited sentence from Source B follows the <strong>opening sound</strong> rule (not just spelling) for <em>a</em> vs. <em>an</em>?
+            <span class="th-hint">ข้อใดใช้ a / an ตาม "เสียงขึ้นต้น" ของคำศัพท์ได้อย่างถูกต้อง?</span>
+          </p>
+          <div class="opt-list" data-qid="q1_3">
+            <label class="opt-item"><input type="radio" name="q1_3" value="A"> A. Every student volunteer wears <strong>an</strong> uniform and arrives <strong>a</strong> hour early.</label>
+            <label class="opt-item"><input type="radio" name="q1_3" value="B"> B. Every student volunteer wears <strong>a</strong> uniform and arrives <strong>an</strong> hour early.</label>
+            <label class="opt-item"><input type="radio" name="q1_3" value="C"> C. Every student volunteer wears <strong>an</strong> uniform and arrives <strong>an</strong> hour early.</label>
+            <label class="opt-item"><input type="radio" name="q1_3" value="D"> D. Every student volunteer wears <strong>Ø</strong> uniform and arrives <strong>a</strong> hour early.</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q1.4 (1 Mark)</span>
+            <span class="q-meta">Reflect on Form · Zero Article · δ = &minus;0.45</span>
+          </div>
+          <p class="q-prompt">
+            Why should the editor write <em>"We love <strong>Ø</strong> Songkran"</em> (zero article) but keep <em>"<strong>the</strong> Songkran Festival"</em>?
+            <span class="th-hint">เหตุใดชื่อวันเทศกาลเดี่ยว ๆ จึงไม่ใช้ the แต่เมื่อมีคำว่า Festival ต่อท้ายจึงใช้ the ได้?</span>
+          </p>
+          <div class="opt-list" data-qid="q1_4">
+            <label class="opt-item"><input type="radio" name="q1_4" value="A"> A. Named holidays take zero article (Ø) alone, whereas adding a common noun like "Festival" makes it a specific named event taking "the."</label>
+            <label class="opt-item"><input type="radio" name="q1_4" value="B"> B. Thai festivals never use "the" in any English sentence.</label>
+            <label class="opt-item"><input type="radio" name="q1_4" value="C"> C. "Songkran" is a plural noun so it requires "a."</label>
+            <label class="opt-item"><input type="radio" name="q1_4" value="D"> D. "Festival" starts with a vowel sound.</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q1.5 (2 Marks · PCM 0–2)</span>
+            <span class="q-meta">Thai-L1 Error Repair · δ = &minus;0.20</span>
+          </div>
+          <p class="q-prompt">
+            <strong>Interactive Editor Audit:</strong> Select the natural English correction for all 3 errors from Source B (2 marks for 3/3; 1 mark for 2/3).
+            <span class="th-hint">เลือกวิธีแก้ไขข้อผิดพลาดด้าน article ที่พบบ่อยทั้ง 3 ประโยค</span>
+          </p>
+          <div class="sort-row">
+            <span>1. "My sister carried <u>krathong</u> home."</span>
+            <select id="q1_5_a">
+              <option value="">-- Select Correction --</option>
+              <option value="A_KRATHONG">carried a krathong (singular countable noun)</option>
+              <option value="AN_KRATHONG">carried an krathong (vowel sound)</option>
+              <option value="NO_CHANGE">Keep "carried krathong" (no article needed)</option>
+            </select>
+          </div>
+          <div class="sort-row">
+            <span>2. "We watched <u>a amazing</u> dragon dance."</span>
+            <select id="q1_5_b">
+              <option value="">-- Select Correction --</option>
+              <option value="AN_AMAZING">watched an amazing (starts with vowel sound)</option>
+              <option value="ZERO_AMAZING">watched Ø amazing (general plural)</option>
+              <option value="NO_CHANGE">Keep "a amazing" (correct as written)</option>
+            </select>
+          </div>
+          <div class="sort-row">
+            <span>3. "I visited <u>the Loy Krathong</u> with my family."</span>
+            <select id="q1_5_c">
+              <option value="">-- Select Correction --</option>
+              <option value="ZERO_LK">visited Ø Loy Krathong (named holiday)</option>
+              <option value="A_LK">visited a Loy Krathong (first mention)</option>
+              <option value="NO_CHANGE">Keep "the Loy Krathong" (unique noun)</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="text-align:right;">
+          <button type="button" class="btn btn-primary" data-goto="2">Next: Unit 2 (Festival Showdown) →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= UNIT 2 ================= -->
+    <div id="unitPanel2" class="split-exam hidden">
+      <div class="stimulus-pane">
+        <span class="tag tag-amber">PISA Unit 2 · Understand &amp; Evaluate · Multi-Source</span>
+        <h2 style="margin:8px 0 6px;color:var(--navy);">Thai vs. Global Festival Showdown</h2>
+        <p style="margin-top:0;">
+          Compare the non-continuous festival data matrix with two conflicting traveler reviews. Check how
+          <span class="gloss-term" data-term="comparative">comparatives</span> (2 items) and
+          <span class="gloss-term" data-term="superlative">superlatives</span> (3+ items) match the evidence.
+        </p>
+
+        <table class="acad">
+          <thead>
+            <tr>
+              <th>Festival</th>
+              <th>Avg Temp</th>
+              <th>Daily Crowd</th>
+              <th>Noise /10</th>
+              <th>Visual Style</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Songkran</strong> (TH)</td><td>36°C</td><td>450,000</td><td>9.5</td><td>Water &amp; floral shirts</td></tr>
+            <tr><td><strong>Yi Peng</strong> (TH)</td><td>22°C</td><td>180,000</td><td>5.5</td><td>Sky lanterns &amp; lights</td></tr>
+            <tr><td><strong>Halloween</strong> (US)</td><td>12°C</td><td>300,000</td><td>7.5</td><td>Costumes &amp; pumpkins</td></tr>
+            <tr><td><strong>Rio Carnival</strong> (BR)</td><td>31°C</td><td>2,000,000</td><td>10.0</td><td>Samba floats &amp; feathers</td></tr>
+          </tbody>
+        </table>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 420 155" width="420" height="155" aria-label="Festival Noise and Temperature Comparison Chart">
+            <rect x="0" y="0" width="420" height="155" rx="8" fill="#FFFFFF"/>
+            <line x1="46" y1="126" x2="400" y2="126" stroke="#141E3C" stroke-width="1.6"/>
+            <line x1="46" y1="22" x2="46" y2="126" stroke="#141E3C" stroke-width="1.6"/>
+            <!-- Bars: Noise (/10 scaled x10) in Sapphire, Temp (/40 scaled x100) in Amber -->
+            <!-- Songkran -->
+            <rect x="64" y="31" width="24" height="95" rx="3" fill="#1D4ED8"/>
+            <rect x="92" y="36" width="24" height="90" rx="3" fill="#B45309"/>
+            <text x="90" y="142" font-size="11" font-weight="bold" fill="#141E3C" text-anchor="middle">Songkran</text>
+            <!-- Yi Peng -->
+            <rect x="152" y="71" width="24" height="55" rx="3" fill="#1D4ED8"/>
+            <rect x="180" y="71" width="24" height="55" rx="3" fill="#B45309"/>
+            <text x="178" y="142" font-size="11" font-weight="bold" fill="#141E3C" text-anchor="middle">Yi Peng</text>
+            <!-- Halloween -->
+            <rect x="240" y="51" width="24" height="75" rx="3" fill="#1D4ED8"/>
+            <rect x="268" y="96" width="24" height="30" rx="3" fill="#B45309"/>
+            <text x="266" y="142" font-size="11" font-weight="bold" fill="#141E3C" text-anchor="middle">Halloween</text>
+            <!-- Rio -->
+            <rect x="328" y="26" width="24" height="100" rx="3" fill="#1D4ED8"/>
+            <rect x="356" y="48" width="24" height="78" rx="3" fill="#B45309"/>
+            <text x="354" y="142" font-size="11" font-weight="bold" fill="#141E3C" text-anchor="middle">Rio</text>
+            <!-- Legend -->
+            <rect x="180" y="6" width="11" height="9" rx="2" fill="#1D4ED8"/>
+            <text x="195" y="14" font-size="10.5" fill="#1E293B">Noise Rating (/10)</text>
+            <rect x="295" y="6" width="11" height="9" rx="2" fill="#B45309"/>
+            <text x="310" y="14" font-size="10.5" fill="#1E293B">Avg Temp (°C)</text>
+          </svg>
+          <div class="svg-caption">Figure 2.1: Noise intensity and average festival temperatures across four celebrations.</div>
+        </div>
+
+        <div class="source-card amber">
+          <div class="source-label">Traveler Reviews (Spot Exaggerations &amp; Grammar Errors)</div>
+          <p style="margin:4px 0;"><strong>Maya (Bangkok):</strong> "Rio Carnival is more crowded than Songkran, and mango sticky rice at Songkran is <em>more better</em> than any festival dessert! Honestly, Yi Peng is the most meaningful festival in the entire world."</p>
+          <p style="margin:4px 0;"><strong>Lucas (Madrid):</strong> "I loved Halloween—its street parties are so loud that Halloween is definitely <em>the loudest</em> festival of all four!"</p>
+        </div>
+      </div>
+
+      <div class="question-pane">
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q2.1 (1 Mark)</span>
+            <span class="q-meta">Locate &amp; Apply · 1-Syllable CVC · δ = &minus;0.30</span>
+          </div>
+          <p class="q-prompt">
+            Using the data matrix, which sentence accurately compares the temperatures of <strong>Songkran (36°C)</strong> and <strong>Yi Peng (22°C)</strong>?
+            <span class="th-hint">เลือกประโยคเปรียบเทียบขั้นกว่า (Comparative) ที่สะกดถูกต้องตามกฎ CVC 1 พยางค์</span>
+          </p>
+          <div class="opt-list" data-qid="q2_1">
+            <label class="opt-item"><input type="radio" name="q2_1" value="A"> A. Songkran is <strong>hotter than</strong> Yi Peng.</label>
+            <label class="opt-item"><input type="radio" name="q2_1" value="B"> B. Songkran is <strong>more hot than</strong> Yi Peng.</label>
+            <label class="opt-item"><input type="radio" name="q2_1" value="C"> C. Songkran is <strong>the hottest than</strong> Yi Peng.</label>
+            <label class="opt-item"><input type="radio" name="q2_1" value="D"> D. Songkran is <strong>hoter than</strong> Yi Peng.</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q2.2 (1 Mark)</span>
+            <span class="q-meta">Understand · 2-Syl (-y) &amp; 3-Syl · δ = +0.10</span>
+          </div>
+          <p class="q-prompt">
+            Which sentence correctly applies both the <strong>-y superlative rule</strong> and the <strong>multi-syllable comparative rule</strong> to the matrix?
+            <span class="th-hint">ข้อใดใช้คำคุณศัพท์ขั้นสูงสุด (ลงท้าย -y) และขั้นกว่า (3 พยางค์) ได้ถูกต้องตามข้อมูล?</span>
+          </p>
+          <div class="opt-list" data-qid="q2_2">
+            <label class="opt-item"><input type="radio" name="q2_2" value="A"> A. Rio Carnival is <strong>the most busy</strong> event, and Yi Peng is <strong>colorfuller than</strong> Halloween.</label>
+            <label class="opt-item"><input type="radio" name="q2_2" value="B"> B. Rio Carnival is <strong>the busiest</strong> event, and Yi Peng is <strong>more colorful than</strong> Halloween.</label>
+            <label class="opt-item"><input type="radio" name="q2_2" value="C"> C. Yi Peng is <strong>the busiest</strong> event, and Rio Carnival is <strong>quieter than</strong> Yi Peng.</label>
+            <label class="opt-item"><input type="radio" name="q2_2" value="D"> D. Rio Carnival is <strong>busier</strong> of all four events, and Halloween is <strong>more colorful</strong>.</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q2.3 (1 Mark)</span>
+            <span class="q-meta">Evaluate · Irregular Adjectives · δ = +0.35</span>
+          </div>
+          <p class="q-prompt">
+            Maya writes: <em>"Mango sticky rice at Songkran is <strong>more better</strong> than any festival dessert."</em> How should you fix this to rank it #1 among all festival desserts?
+            <span class="th-hint">คำว่า "good" เป็นคำคุณศัพท์เปลี่ยนรูปไม่ปกติ (irregular) ควรแก้ไขอย่างไรเมื่อจัดอันดับที่ 1 จากทั้งหมด?</span>
+          </p>
+          <div class="opt-list" data-qid="q2_3">
+            <label class="opt-item"><input type="radio" name="q2_3" value="A"> A. Change to "the most good" because it is a superlative.</label>
+            <label class="opt-item"><input type="radio" name="q2_3" value="B"> B. Remove the double comparative and use the irregular superlative <strong>"the best"</strong> for ranking 3+ desserts.</label>
+            <label class="opt-item"><input type="radio" name="q2_3" value="C"> C. Change to "gooder than" because "good" has one syllable.</label>
+            <label class="opt-item"><input type="radio" name="q2_3" value="D"> D. Keep "more better" to make the review sound stronger.</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q2.4 (3 Marks · PCM 0–3)</span>
+            <span class="q-meta">Evaluate &amp; Reflect · Fact vs. Opinion · δ = +0.60</span>
+          </div>
+          <p class="q-prompt">
+            <strong>Multi-Source Claim Verification:</strong> Check each claim from Maya and Lucas against the Data Matrix (1 mark each, max 3).
+            <span class="th-hint">ตรวจสอบข้อความทั้ง 3 ข้อจากรีวิวเทียบกับตารางข้อมูล (ตรงตามข้อมูล / ขัดแย้งกับข้อมูล / ความคิดเห็นส่วนตัว)</span>
+          </p>
+          <div class="sort-row">
+            <span>1. "Rio Carnival is more crowded than Songkran."</span>
+            <select id="q2_4_a">
+              <option value="">-- Select Verification --</option>
+              <option value="VERIFIED">Verified by Data Matrix (2.0M &gt; 450k)</option>
+              <option value="REFUTED">Refuted by Data Matrix</option>
+              <option value="OPINION">Subjective Opinion (Unverifiable)</option>
+            </select>
+          </div>
+          <div class="sort-row">
+            <span>2. "Halloween is the loudest festival of all four."</span>
+            <select id="q2_4_b">
+              <option value="">-- Select Verification --</option>
+              <option value="VERIFIED">Verified by Data Matrix</option>
+              <option value="REFUTED">Refuted by Data Matrix (Rio 10.0 &amp; Songkran 9.5 are louder)</option>
+              <option value="OPINION">Subjective Opinion (Unverifiable)</option>
+            </select>
+          </div>
+          <div class="sort-row">
+            <span>3. "Yi Peng is the most meaningful festival in the entire world."</span>
+            <select id="q2_4_c">
+              <option value="">-- Select Verification --</option>
+              <option value="VERIFIED">Verified by Data Matrix</option>
+              <option value="REFUTED">Refuted by Data Matrix</option>
+              <option value="OPINION">Subjective Opinion (Personal value judgment)</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;">
+          <button type="button" class="btn btn-outline" data-goto="1">← Back to Unit 1</button>
+          <button type="button" class="btn btn-primary" data-goto="3">Next: Unit 3 (Yi Peng Press Brief) →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= UNIT 3 ================= -->
+    <div id="unitPanel3" class="split-exam hidden">
+      <div class="stimulus-pane">
+        <span class="tag tag-teal">PISA Unit 3 · Evaluate &amp; Reflect · Digital Multi-Source</span>
+        <h2 style="margin:8px 0 6px;color:var(--navy);">Chiang Mai Yi Peng Press Brief &amp; Interview Audit</h2>
+        <p style="margin-top:0;">
+          You are preparing a live interview with the Yi Peng festival organizer in Chiang Mai. Compare the official municipal email with a tourist forum comment, and apply the
+          <span class="gloss-term" data-term="wh_order">4-step WH-question order</span> (never dropping the
+          <span class="gloss-term" data-term="auxiliary">auxiliary verb</span>).
+        </p>
+
+        <div class="source-card teal">
+          <div class="source-label">Source 1 · Official Chiang Mai Municipal Press Email</div>
+          <p style="margin:4px 0;">
+            <strong>Subject:</strong> Yi Peng 2026 Safety &amp; Eco-Lantern Guidelines<br>
+            "Yi Peng celebrates letting go of bad luck and welcoming good fortune. Local communities decorate streets with handmade bamboo lanterns along the Ping River. Our eco-coordinator, <strong>Dr. Niran</strong>, leads the biodegradable lantern initiative. <strong>Safety Notice:</strong> For flight safety, sky lantern releases inside the airport zone are restricted after <strong>9:00 PM</strong>; approved zones remain open outside the flight corridor."
+          </p>
+        </div>
+
+        <div class="source-card amber">
+          <div class="source-label">Source 2 · Unverified Tourist Forum Post (Conflicting Claim)</div>
+          <p style="margin:4px 0;">
+            <em>@TravelMax99:</em> "Don't worry about rules! You can launch sky lanterns anywhere in Chiang Mai all night long—nobody checks!"
+          </p>
+        </div>
+
+        <div class="source-card">
+          <div class="source-label">Source 3 · Junior Reporter's Broken Draft Question</div>
+          <p style="margin:4px 0;">
+            <em>Draft Q:</em> <code>"When Yi Peng starts and where visitors go to watch the parade?"</code>
+          </p>
+        </div>
+      </div>
+
+      <div class="question-pane">
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q3.1 (1 Mark)</span>
+            <span class="q-meta">Locate &amp; Match WH-Word · δ = +0.20</span>
+          </div>
+          <p class="q-prompt">
+            During the interview, Dr. Niran answers: <em>"Because releasing lanterns symbolizes letting go of bad luck and welcoming good fortune."</em> Which WH-question prompted this answer?
+            <span class="th-hint">คำตอบให้ "เหตุผลและความหมายทางวัฒนธรรม" ดังนั้นควรใช้คำถาม WH-word ใด?</span>
+          </p>
+          <div class="opt-list" data-qid="q3_1">
+            <label class="opt-item"><input type="radio" name="q3_1" value="A"> A. Where do people buy paper lanterns?</label>
+            <label class="opt-item"><input type="radio" name="q3_1" value="B"> B. Why do people release sky lanterns during Yi Peng?</label>
+            <label class="opt-item"><input type="radio" name="q3_1" value="C"> C. When does the Ping River parade begin?</label>
+            <label class="opt-item"><input type="radio" name="q3_1" value="D"> D. Who sells bamboo lanterns near the temple?</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q3.2 (2 Marks)</span>
+            <span class="q-meta">Reflect on Form · Auxiliary Verbs · δ = +0.55</span>
+          </div>
+          <p class="q-prompt">
+            Look at Source 3: <em>"When Yi Peng starts and where visitors go to watch the parade?"</em> Which revision correctly restores the missing auxiliary verbs?
+            <span class="th-hint">เลือกประโยคที่เติมกริยาช่วย (does / do) และใช้กริยาช่อง 1 รูปเดิม (base verb) ได้ถูกต้อง</span>
+          </p>
+          <div class="opt-list" data-qid="q3_2">
+            <label class="opt-item"><input type="radio" name="q3_2" value="A"> A. "When <strong>does</strong> Yi Peng <strong>start</strong>, and where <strong>do</strong> visitors <strong>go</strong> to watch the parade?"</label>
+            <label class="opt-item"><input type="radio" name="q3_2" value="B"> B. "When <strong>does</strong> Yi Peng <strong>starts</strong>, and where <strong>does</strong> visitors <strong>go</strong> to watch the parade?"</label>
+            <label class="opt-item"><input type="radio" name="q3_2" value="C"> C. "When <strong>is</strong> Yi Peng <strong>start</strong>, and where <strong>are</strong> visitors <strong>go</strong> to watch the parade?"</label>
+            <label class="opt-item"><input type="radio" name="q3_2" value="D"> D. "When <strong>do</strong> Yi Peng <strong>start</strong>, and where visitors <strong>do go</strong> to watch the parade?"</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q3.3 (2 Marks)</span>
+            <span class="q-meta">Evaluate Multi-Source Conflict · δ = +0.85</span>
+          </div>
+          <p class="q-prompt">
+            Source 1 (Official Email) and Source 2 (Tourist Forum) directly contradict each other on lantern rules. Which interview question best verifies the real policy with Dr. Niran?
+            <span class="th-hint">เมื่อแหล่งข้อมูล 2 แหล่งขัดแย้งกัน คำถามใดตรวจสอบข้อเท็จจริงด้านความปลอดภัยได้ตรงประเด็นและถูกหลักไวยากรณ์ที่สุด?</span>
+          </p>
+          <div class="opt-list" data-qid="q3_3">
+            <label class="opt-item"><input type="radio" name="q3_3" value="A"> A. "Why @TravelMax99 likes Chiang Mai so much?"</label>
+            <label class="opt-item"><input type="radio" name="q3_3" value="B"> B. "Where are visitors legally allowed to release lanterns after 9:00 PM, and how does the city protect flight safety?"</label>
+            <label class="opt-item"><input type="radio" name="q3_3" value="C"> C. "What color shirt do tourists wear at the airport?"</label>
+            <label class="opt-item"><input type="radio" name="q3_3" value="D"> D. "How many followers does @TravelMax99 have online?"</label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q3.4 (3 Marks · PCM 0–3)</span>
+            <span class="q-meta">Interactive WH-Interview Builder · δ = +1.20</span>
+          </div>
+          <p class="q-prompt">
+            <strong>Press Interview Question Builder:</strong> Match each reporting goal to the grammatically accurate WH-question (1 mark each, max 3).
+            <span class="th-hint">เลือกคำถามสัมภาษณ์ที่ตรงวัตถุประสงค์และถูกโครงสร้างไวยากรณ์ทั้ง 3 ข้อ</span>
+          </p>
+          <div class="sort-row">
+            <span>1. Ask about decoration <strong>method</strong> (How):</span>
+            <select id="q3_4_a">
+              <option value="">-- Choose WH-Question --</option>
+              <option value="HOW_DECORATE">How do local communities decorate the streets before Yi Peng?</option>
+              <option value="HOW_NO_AUX">How local communities decorate the streets before Yi Peng?</option>
+              <option value="WHAT_DECORATE">When do local communities decorate the streets?</option>
+            </select>
+          </div>
+          <div class="sort-row">
+            <span>2. Ask about <strong>popularity</strong> using 'Be' (no 'do' needed):</span>
+            <select id="q3_4_b">
+              <option value="">-- Choose WH-Question --</option>
+              <option value="WHY_POPULAR">Why is Yi Peng so popular with international visitors?</option>
+              <option value="WHY_DO_IS">Why does Yi Peng is so popular with visitors?</option>
+              <option value="WHY_WRONG_ORDER">Why Yi Peng is so popular with visitors?</option>
+            </select>
+          </div>
+          <div class="sort-row">
+            <span>3. Ask which <strong>person</strong> leads the eco-lantern project (Who):</span>
+            <select id="q3_4_c">
+              <option value="">-- Choose WH-Question --</option>
+              <option value="WHO_LEADS">Who coordinates the biodegradable lantern project in Chiang Mai?</option>
+              <option value="WHERE_LEADS">Where coordinates the biodegradable lantern project?</option>
+              <option value="WHO_DO_LEADS">Who do coordinates the biodegradable lantern project?</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;">
+          <button type="button" class="btn btn-outline" data-goto="2">← Back to Unit 2</button>
+          <button type="button" class="btn btn-primary" data-goto="4">Next: Unit 4 (Cultural Mediation) →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= UNIT 4 ================= -->
+    <div id="unitPanel4" class="split-exam hidden">
+      <div class="stimulus-pane">
+        <span class="tag tag-purple">PISA Unit 4 · Synthesis &amp; PISA 2025 FLA Mediation</span>
+        <h2 style="margin:8px 0 6px;color:var(--navy);">Festival Recommendation &amp; Reporter Synthesis</h2>
+        <p style="margin-top:0;">
+          An exchange student visiting Thailand for the first time can attend only <strong>one</strong> festival—<strong>Songkran</strong> or <strong>Loy Krathong / Yi Peng</strong>—and wants to know how it compares with a global festival (such as <strong>Halloween</strong> or <strong>Rio Carnival</strong>).
+        </p>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 340 210" width="340" height="210" aria-label="Unit 6 PISA Mastery Ring">
+            <rect x="0" y="0" width="340" height="210" rx="8" fill="#F8FAFC"/>
+            <g transform="translate(170,105)">
+              <circle r="76" fill="none" stroke="#141E3C" stroke-width="28" stroke-dasharray="116 362" stroke-dashoffset="118"/>
+              <circle r="76" fill="none" stroke="#1D4ED8" stroke-width="28" stroke-dasharray="116 362" stroke-dashoffset="-1"/>
+              <circle r="76" fill="none" stroke="#0F766E" stroke-width="28" stroke-dasharray="116 362" stroke-dashoffset="-120"/>
+              <circle r="76" fill="none" stroke="#B45309" stroke-width="28" stroke-dasharray="116 362" stroke-dashoffset="-239"/>
+              <circle r="46" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+              <text y="-4" font-size="12" font-weight="bold" fill="#141E3C" text-anchor="middle">PISA G8</text>
+              <text y="12" font-size="11.5" font-weight="bold" fill="#B45309" text-anchor="middle">Unit 6 KPIs</text>
+              <text x="0" y="-73" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Articles</text>
+              <text x="72" y="4" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Comp/Sup</text>
+              <text x="0" y="80" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">WH-Qs</text>
+              <text x="-71" y="4" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Mediation</text>
+            </g>
+          </svg>
+          <div class="svg-caption">Figure 4.1: Integrated Unit 6 PISA English competencies evaluated by the CRISP-AI engine.</div>
+        </div>
+
+        <div style="background:#EFF6FF;border-left:4px solid var(--sapphire);padding:11px 13px;border-radius:8px;font-size:14px;">
+          <strong>CRISP-AI 4-Attribute Rubric (Target ≥ 100 Words):</strong>
+          <ul style="margin:6px 0 0 18px;padding:0;">
+            <li><strong>a1 (25%):</strong> Article precision (<em>a, an, the, Ø</em>) &amp; zero Thai-L1 traps</li>
+            <li><strong>a2 (30%):</strong> At least 2 comparatives + 1 superlative across 2+ festivals</li>
+            <li><strong>a3 (25%):</strong> Cohesion, ≥100 words, and 2 accurate WH-questions at the end</li>
+            <li><strong>a4 (20%):</strong> Lexical diversity, sentence clarity &amp; natural tone</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="question-pane">
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q4.1 — Festival Mediation Paragraph (10 Marks · CRISP-AI + PCM 0–3)</span>
+            <span class="q-meta">PISA Synthesis · δ = +0.55 to +1.60</span>
+          </div>
+          <p class="q-prompt">
+            <strong>Writing Task (≥100 words):</strong> Write a friendly, informative guide recommending either <strong>Songkran</strong> or <strong>Loy Krathong / Yi Peng</strong> to your exchange friend. Compare it with another festival using <strong>at least 2 comparatives and 1 superlative</strong>, use accurate <strong>articles (a, an, the, Ø)</strong>, and close with <strong>2 WH-questions</strong> to learn what your friend enjoys.
+            <span class="th-hint">เขียนย่อหน้าแนะนำเทศกาลไทยอย่างน้อย 100 คำ โดยเปรียบเทียบกับเทศกาลอื่น (ขั้นกว่าอย่างน้อย 2 คำ, ขั้นสูงสุดอย่างน้อย 1 คำ) ใช้ a/an/the/Ø ให้ถูกต้อง และปิดท้ายด้วยคำถาม WH-questions 2 ข้อ</span>
+          </p>
+
+          <details style="margin-bottom:10px;background:#F8FAFC;border:1px solid #CBD5E1;border-radius:8px;padding:8px 12px;font-size:13.5px;">
+            <summary style="cursor:pointer;font-weight:bold;color:var(--sapphire);">💡 Grade 8 Bilingual Writing Scaffolds (Optional)</summary>
+            <ul style="margin:6px 0 0 18px;padding:0;">
+              <li><strong>Opening (Zero Article + a/an):</strong> <em>If you visit Thailand, I recommend Ø Songkran because it is an exciting celebration...</em></li>
+              <li><strong>Comparison:</strong> <em>Songkran is hotter and louder than Loy Krathong, while Yi Peng is more peaceful than Rio Carnival...</em></li>
+              <li><strong>Superlative:</strong> <em>In my opinion, floating a krathong under the full moon is the most unforgettable experience...</em></li>
+              <li><strong>2 WH-Questions:</strong> <em>What kind of festival food do you want to try? When do you plan to visit Thailand?</em></li>
+            </ul>
+          </details>
+
+          <div class="field">
+            <textarea id="cerInput" rows="8" placeholder="Write your Grade 8 festival mediation response here (Target: 100–130+ words + 2 WH-questions)..."></textarea>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:13.5px;">
+            <span id="wordCountBadge" style="font-weight:bold;color:var(--amber);">Word Count: 0 / 100 target</span>
+            <span style="color:var(--muted);">Paste monitoring active</span>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-head">
+            <span class="q-num">Q4.2 — PISA 2025 FLA Confidence &amp; Speaking Readiness Profile (Non-Graded)</span>
+            <span class="q-meta">Affective &amp; Oral Readiness</span>
+          </div>
+          <div class="sort-row">
+            <span>1. I feel confident comparing two festivals aloud in English (60–90 sec).</span>
+            <select id="id_1">
+              <option value="">-- Select (1–4) --</option>
+              <option value="4">4 — Strongly Agree</option>
+              <option value="3">3 — Agree</option>
+              <option value="2">2 — Disagree</option>
+              <option value="1">1 — Strongly Disagree</option>
+            </select>
+          </div>
+          <div class="sort-row">
+            <span>2. I can form WH-questions with do/does/is accurately during a live interview.</span>
+            <select id="id_2">
+              <option value="">-- Select (1–4) --</option>
+              <option value="4">4 — Strongly Agree</option>
+              <option value="3">3 — Agree</option>
+              <option value="2">2 — Disagree</option>
+              <option value="1">1 — Strongly Disagree</option>
+            </select>
+          </div>
+          <div class="sort-row">
+            <span>3. Which festival pair do you prefer for the live <em>Festival Showdown</em> speaking check?</span>
+            <select id="id_3">
+              <option value="">-- Choose Pair --</option>
+              <option value="Songkran vs. Halloween">Songkran vs. Halloween</option>
+              <option value="Loy Krathong vs. Chinese New Year">Loy Krathong vs. Chinese New Year</option>
+              <option value="Yi Peng vs. Rio Carnival">Yi Peng vs. Rio Carnival</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+          <button type="button" class="btn btn-outline" data-goto="3">← Back to Unit 3</button>
+          <button id="btnSubmitBottom" type="button" class="btn btn-teal">✔ Submit Exam &amp; Run Rasch + CRISP-AI Grading</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 3: AUTOMATED PSYCHOMETRIC GRADING REPORT CARD        -->
+  <!-- ========================================================= -->
+  <section id="viewReport" class="hidden">
+    <div class="no-print" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button id="btnDownloadDoc" type="button" class="btn btn-primary">📄 Download Word Report (.doc)</button>
+        <button id="btnDownloadCsv" type="button" class="btn btn-teal">📊 Export CSV Row (Tracker)</button>
+        <button id="btnPrintPdf" type="button" class="btn btn-amber">🖨 Print / Save PDF</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button id="btnOpenModeration" type="button" class="btn btn-outline">🔐 Teacher MFRM &amp; Speaking Moderation</button>
+        <button id="btnRetake" type="button" class="btn btn-outline">↺ New Attempt</button>
+      </div>
+    </div>
+
+    <div id="reportPrintable" class="card" style="padding:26px;">
+      <div class="report-header">
+        <div>
+          <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#FDE68A;">
+            English 4 (E22102) · Smart World 2 · Grade 8 Thai Bilingual Programme
+          </div>
+          <h2 style="margin:3px 0;font-size:22px;">PISA English &amp; Rasch Individual Grading Report Card</h2>
+          <div id="repMetaLine" style="font-size:13.5px;color:#CBD5E1;">—</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:12px;text-transform:uppercase;color:#FDE68A;">Final Moderated Grade</div>
+          <div id="repFinalHeadline" style="font-size:26px;font-weight:bold;">— / 9.0</div>
+          <div id="repThirtyHeadline" style="font-size:14px;color:#E2E8F0;">— / 30.0 Marks</div>
+        </div>
+      </div>
+
+      <!-- 4-Card KPI Strip -->
+      <div class="grid-4" style="margin-bottom:18px;">
+        <div class="kpi-box">
+          <div class="kpi-label">Rasch Ability (θ)</div>
+          <div class="kpi-val" id="kpiTheta">—</div>
+          <div class="kpi-sub" id="kpiSe">SE(θ) = — logits</div>
+        </div>
+        <div class="kpi-box amber">
+          <div class="kpi-label">PISA &amp; CEFR Band</div>
+          <div class="kpi-val" id="kpiPisa">—</div>
+          <div class="kpi-sub" id="kpiPisaBand">—</div>
+        </div>
+        <div class="kpi-box teal">
+          <div class="kpi-label">CRISP-AI / Hybrid</div>
+          <div class="kpi-val" id="kpiHybrid">—</div>
+          <div class="kpi-sub" id="kpiPcm">Unit 4 PCM: — / 3</div>
+        </div>
+        <div class="kpi-box purple">
+          <div class="kpi-label">Integrity &amp; MFRM</div>
+          <div class="kpi-val" id="kpiMod">—</div>
+          <div class="kpi-sub" id="kpiIntegrity">Flags: 0 · Pen: 0.0</div>
+        </div>
+      </div>
+
+      <!-- Dynamic Inline SVG Charts -->
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="svg-box" style="margin:0;">
+          <div style="font-weight:bold;color:var(--navy);font-size:14.5px;margin-bottom:6px;">
+            Figure 1: Rasch Wright Map — Student Ability (θ) vs. Item Difficulty (δ)
+          </div>
+          <div id="wrightMapContainer"></div>
+          <div class="svg-caption">Items below θ have &gt;50% expected mastery probability; items above θ mark stretch growth zones.</div>
+        </div>
+        <div class="svg-box" style="margin:0;">
+          <div style="font-weight:bold;color:var(--navy);font-size:14.5px;margin-bottom:6px;">
+            Figure 2: CRISP-AI 4-Attribute Profile vs. Grade 8 Benchmark
+          </div>
+          <div id="attrChartContainer"></div>
+          <div class="svg-caption">Unit 4 writing attributes (blue) compared against Grade 8 bilingual target benchmark (0.75, gold).</div>
+        </div>
+      </div>
+
+      <h3 style="color:var(--navy);margin:14px 0 6px;">1. PISA Cognitive KPI, K-S-A &amp; Bloom's Taxonomy Breakdown</h3>
+      <table class="acad">
+        <thead>
+          <tr>
+            <th>Unit &amp; PISA Cognitive KPI</th>
+            <th>Unit 6 Grammar &amp; K-S-A / Bloom's</th>
+            <th>Raw Score</th>
+            <th>Rasch Model</th>
+            <th>Mastery Status</th>
+          </tr>
+        </thead>
+        <tbody id="compTableBody"></tbody>
+      </table>
+
+      <h3 style="color:var(--navy);margin:16px 0 6px;">2. CRISP-AI 4-Attribute &amp; MFRM Psychometric Ledger</h3>
+      <table class="acad">
+        <thead>
+          <tr>
+            <th>CRISP-AI Criterion / Psychometric Metric</th>
+            <th>Weight / Scale</th>
+            <th>Student Score</th>
+            <th>G8 Target</th>
+            <th>Diagnostic Note</th>
+          </tr>
+        </thead>
+        <tbody id="crispTableBody"></tbody>
+      </table>
+
+      <div class="feedback-box" style="margin-top:16px;">
+        <h3 style="margin:0 0 6px;color:var(--teal);">Strengths &amp; Encouraging Feedback</h3>
+        <p id="repStrengths" style="margin:0;font-size:15px;"></p>
+      </div>
+
+      <div class="fixes-box">
+        <h3 style="margin:0 0 6px;color:var(--amber);">3 Specific Grammar &amp; PISA Reading Fixes</h3>
+        <ol id="repFixes" style="margin:0 0 0 20px;padding:0;font-size:14.5px;"></ol>
+      </div>
+
+      <div style="border-top:1px solid #E2E8F0;padding-top:10px;margin-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;font-size:12.5px;color:var(--muted);">
+        <span>Unit 6: Festival PISA English CBA · Joint Rasch MLE, CRISP-AI &amp; MFRM Engine · Grade 8 Bilingual</span>
+        <span id="repIdentityFooter">FLA Profile: —</span>
+      </div>
+    </div>
+
+    <!-- Passcode-Protected Teacher MFRM & Speaking Moderation Drawer -->
+    <div id="modPanel" class="mod-panel no-print hidden">
+      <h3 style="margin:0 0 8px;color:var(--navy);">🔐 Teacher MFRM &amp; Live Speaking Moderation Panel</h3>
+      <div id="modLockRow" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <input id="modPassInput" type="password" placeholder="Enter Teacher Passcode (default: SMBP2026)" style="padding:7px 11px;border-radius:8px;border:1.5px solid var(--border);width:300px;">
+        <button id="btnUnlockMod" type="button" class="btn btn-primary btn-sm">Unlock Moderation</button>
+      </div>
+      <div id="modControls" class="hidden" style="margin-top:12px;">
+        <div class="grid-3">
+          <div class="field">
+            <label for="modAdjInput">MFRM Human Adjustment (&minus;3.0 to +1.0 on /9.0 scale)</label>
+            <input id="modAdjInput" type="number" step="0.5" min="-3.0" max="1.0" value="0.0">
+          </div>
+          <div class="field">
+            <label for="modPenInput">Integrity Penalty Override (&minus;2.0 to 0.0)</label>
+            <input id="modPenInput" type="number" step="0.5" min="-2.0" max="0.0" value="0.0">
+          </div>
+          <div class="field">
+            <label for="modSpeakInput">Live Speaking Rubric (Slide 15: 0–5)</label>
+            <select id="modSpeakInput">
+              <option value="Not Scored">Not Scored Yet</option>
+              <option value="5/5 (C1 Fluency &amp; Accuracy)">5/5 (C1 Fluency &amp; Accuracy)</option>
+              <option value="4/5 (B2 Clear Comparisons &amp; WH-Qs)">4/5 (B2 Clear Comparisons &amp; WH-Qs)</option>
+              <option value="3/5 (B1 Developing Accuracy)">3/5 (B1 Developing Accuracy)</option>
+              <option value="2/5 (A2 Needs Article/Aux Drills)">2/5 (A2 Needs Article/Aux Drills)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field" style="margin-top:10px;">
+          <label for="modNoteInput">Teacher Moderation &amp; Speaking Feedback Note</label>
+          <input id="modNoteInput" type="text" placeholder="e.g., Strong 90-second Songkran vs. Halloween pitch; watch zero article before holidays.">
+        </div>
+        <div style="margin-top:10px;">
+          <button id="btnApplyMod" type="button" class="btn btn-teal btn-sm">✔ Apply MFRM Moderation &amp; Refresh Report</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- EN/TH Grammar Glossary Drawer -->
+<div id="glossaryBackdrop" class="drawer-backdrop hidden">
+  <div class="drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <h2 style="margin:0;color:var(--navy);font-size:20px;">📖 EN/TH Unit 6 Grammar Glossary</h2>
+      <button id="btnCloseGlossary" type="button" class="btn btn-outline btn-sm">✕ Close</button>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);margin-top:0;">Quick bilingual reference for Smart World 2, Unit 6: Festival:</p>
+    <div id="glossaryList"></div>
+  </div>
+</div>
+
+<!-- Confirmation Modal -->
+<div id="confirmBackdrop" class="modal-backdrop hidden">
+  <div class="modal">
+    <h3 id="modalTitle" style="margin:0 0 8px;color:var(--navy);">Submit PISA English Exam?</h3>
+    <p id="modalBody" style="margin:0 0 16px;font-size:15px;color:var(--text);"></p>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button id="btnModalCancel" type="button" class="btn btn-outline btn-sm">Cancel</button>
+      <button id="btnModalConfirm" type="button" class="btn btn-teal btn-sm">Confirm &amp; Grade</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script>
+(function() {
+  "use strict";
+
+  // =========================================================================
+  // 1. BILINGUAL GRAMMAR GLOSSARY & CALIBRATED RASCH ITEM BANK
+  // =========================================================================
+  const GLOSSARY = [
+    { key: "articles", en: "Articles (a / an / the)", th: "คำนำหน้านาม (a / an / the)", def: "Use 'a' before consonant sounds (a lantern, a uniform), 'an' before vowel sounds (an hour, an exciting show), and 'the' for second mention or unique nouns (the full moon, the Chao Phraya River)." },
+    { key: "zero_article", en: "Zero Article (Ø)", th: "การไม่ใช้คำนำหน้านาม (Ø)", def: "Use no article before named holidays (Ø Songkran, Ø Loy Krathong) or general plurals (Ø bright lanterns). Add 'the' only when paired with 'Festival' (the Songkran Festival)." },
+    { key: "comparative", en: "Comparative Adjectives", th: "คำคุณศัพท์ขั้นกว่า", def: "Compare 2 items + 'than': 1-syllable (+ -er, CVC double consonant: hotter), 2-syllable -y (-ier: busier), 2+ syllables (more + adj: more colorful), irregular (better / worse)." },
+    { key: "superlative", en: "Superlative Adjectives", th: "คำคุณศัพท์ขั้นสูงสุด", def: "Rank #1 in a group of 3+ items using 'the': the loudest, the hottest, the busiest, the most colorful, the best / the worst." },
+    { key: "wh_order", en: "4-Step WH-Question Order", th: "โครงสร้างคำถาม WH-Questions 4 ขั้น", def: "WH-word + Auxiliary (do/does/did/is/are) + Subject + Base Verb? Example: 'When does Songkran start?'" },
+    { key: "auxiliary", en: "Auxiliary (Helper) Verb", th: "กริยาช่วย (do / does / is / are)", def: "Never drop the helper verb in WH-questions. Use 'does + base verb' for He/She/It, 'do + base verb' for I/You/We/They, and 'is/are' directly after the WH-word when using 'be'." }
+  ];
+
+  const ITEMS = [
+    { id: "q1_1", unit: 1, label: "U1.1 Specific/Unique 'the'", type: "dich", max: 1, delta: -1.40, ans: "B" },
+    { id: "q1_2", unit: 1, label: "U1.2 First→Second Mention", type: "dich", max: 1, delta: -1.05, ans: "C" },
+    { id: "q1_3", unit: 1, label: "U1.3 Phonetic a/an Rule", type: "dich", max: 1, delta: -0.70, ans: "B" },
+    { id: "q1_4", unit: 1, label: "U1.4 Zero Article Holiday", type: "dich", max: 1, delta: -0.45, ans: "A" },
+    { id: "q1_5", unit: 1, label: "U1.5 Thai-L1 Article Audit", type: "pcm", max: 2, thresholds: [-0.45, 0.05], delta: -0.20 },
+    { id: "q2_1", unit: 2, label: "U2.1 CVC Comparative", type: "dich", max: 1, delta: -0.30, ans: "A" },
+    { id: "q2_2", unit: 2, label: "U2.2 -y & 3-Syl Matrix", type: "dich", max: 1, delta: 0.10, ans: "B" },
+    { id: "q2_3", unit: 2, label: "U2.3 Irregular Superlative", type: "dich", max: 1, delta: 0.35, ans: "B" },
+    { id: "q2_4", unit: 2, label: "U2.4 Fact vs. Opinion Audit", type: "pcm", max: 3, thresholds: [0.15, 0.60, 1.05], delta: 0.60 },
+    { id: "q3_1", unit: 3, label: "U3.1 WH-Word Matching", type: "dich", max: 1, delta: 0.20, ans: "B" },
+    { id: "q3_2", unit: 3, label: "U3.2 Auxiliary Restoration", type: "dich", max: 2, delta: 0.55, ans: "A" },
+    { id: "q3_3", unit: 3, label: "U3.3 Multi-Source Conflict", type: "dich", max: 2, delta: 0.85, ans: "B" },
+    { id: "q3_4", unit: 3, label: "U3.4 WH-Interview Builder", type: "pcm", max: 3, thresholds: [0.75, 1.20, 1.65], delta: 1.20 },
+    { id: "q4_1", unit: 4, label: "U4.1 Mediation Synthesis", type: "pcm", max: 3, thresholds: [0.55, 1.05, 1.55], delta: 1.05 }
+  ];
+
+  // =========================================================================
+  // 2. APPLICATION STATE
+  // =========================================================================
+  const state = {
+    started: false,
+    submitted: false,
+    activeUnit: 1,
+    showThai: true,
+    secondsLeft: 45 * 60,
+    timerId: null,
+    tabSwitches: 0,
+    pasteAttempts: 0,
+    candidate: { name: "Pawin", id: "", cls: "Grade 8 (M.2) · English 4 (E22102)" },
+    mfrmAdj: 0.0,
+    penaltyOverride: null,
+    speakingScore: "Not Scored",
+    modNote: "",
+    lastReport: null
+  };
+
+  // =========================================================================
+  // 3. DOM HELPERS & UI FEEDBACK
+  // =========================================================================
+  const $ = (id) => document.getElementById(id);
+
+  function showToast(msg) {
+    const t = $("toast");
+    t.textContent = msg;
+    t.classList.remove("hidden");
+    clearTimeout(t._tid);
+    t._tid = setTimeout(() => t.classList.add("hidden"), 3400);
+  }
+
+  function renderGlossary(highlightKey) {
+    const list = $("glossaryList");
+    list.innerHTML = GLOSSARY.map(g => {
+      const hl = highlightKey && g.key === highlightKey ? "background:#FEF3C7;border-left-color:#B45309;" : "";
+      return `<div class="gloss-card" style="${hl}">
+        <div style="font-weight:bold;color:var(--navy);font-size:15.5px;">${g.en} <span style="color:var(--sapphire);">(${g.th})</span></div>
+        <div style="font-size:14px;color:var(--text);margin-top:3px;">${g.def}</div>
+      </div>`;
+    }).join("");
+  }
+
+  function openGlossary(key) {
+    renderGlossary(key || null);
+    $("glossaryBackdrop").classList.remove("hidden");
+  }
+
+  function formatTime(sec) {
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return `⏱ ${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  }
+
+  function updateIntegrityUI() {
+    const flags = state.tabSwitches + state.pasteAttempts;
+    const pill = $("integrityPill");
+    pill.textContent = `🛡 Integrity: ${flags} Flag${flags === 1 ? "" : "s"}`;
+    pill.classList.toggle("warn", flags > 0);
+  }
+
+  function getRadioVal(name) {
+    const checked = document.querySelector(`input[name="${name}"]:checked`);
+    return checked ? checked.value : "";
+  }
+
+  function countWords(text) {
+    const trimmed = (text || "").trim();
+    if (!trimmed) return 0;
+    return trimmed.split(/\s+/).filter(Boolean).length;
+  }
+
+  function updateProgress() {
+    let u1 = 0, u2 = 0, u3 = 0;
+    ["q1_1", "q1_2", "q1_3", "q1_4"].forEach(k => { if (getRadioVal(k)) u1++; });
+    if ($("q1_5_a").value && $("q1_5_b").value && $("q1_5_c").value) u1++;
+
+    ["q2_1", "q2_2", "q2_3"].forEach(k => { if (getRadioVal(k)) u2++; });
+    if ($("q2_4_a").value && $("q2_4_b").value && $("q2_4_c").value) u2++;
+
+    ["q3_1", "q3_2", "q3_3"].forEach(k => { if (getRadioVal(k)) u3++; });
+    if ($("q3_4_a").value && $("q3_4_b").value && $("q3_4_c").value) u3++;
+
+    const wc = countWords($("cerInput").value);
+    const idCount = [$("id_1").value, $("id_2").value, $("id_3").value].filter(Boolean).length;
+
+    $("progU1").textContent = `${u1} / 5 answered`;
+    $("progU2").textContent = `${u2} / 4 answered`;
+    $("progU3").textContent = `${u3} / 4 answered`;
+    $("progU4").textContent = `${wc} words · Profile ${idCount}/3`;
+
+    const total = u1 + u2 + u3 + (wc >= 20 ? 1 : 0);
+    $("overallProgressText").textContent = `Progress: ${total} / 14 tasks active`;
+
+    const badge = $("wordCountBadge");
+    badge.textContent = `Word Count: ${wc} / 100 target`;
+    badge.style.color = wc >= 100 ? "var(--teal)" : (wc >= 60 ? "var(--sapphire)" : "var(--amber)");
+  }
+
+  function switchUnit(unitNum) {
+    state.activeUnit = unitNum;
+    [1, 2, 3, 4].forEach(n => {
+      $(`unitPanel${n}`).classList.toggle("hidden", n !== unitNum);
+    });
+    document.querySelectorAll(".unit-tab").forEach(btn => {
+      btn.classList.toggle("active", Number(btn.dataset.unit) === unitNum);
+    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  // =========================================================================
+  // 4. CRISP-AI 4-ATTRIBUTE SCORING ENGINE (UNIT 4 FESTIVAL MEDIATION)
+  // =========================================================================
+  function scoreMediationEssay(rawText) {
+    const text = (rawText || "").trim();
+    const lower = text.toLowerCase();
+    const wc = countWords(text);
+
+    // a1: Article Precision & Thai-L1 Trap Avoidance (25%)
+    const articleMatches = (lower.match(/\b(a|an|the)\s+[a-z]+/g) || []).length;
+    const trapMatches = (lower.match(/\b(the songkran|the loy krathong|the yi peng|the halloween|a exciting|a amazing|a hour|an uniform|more better|more hotter|more louder)\b/g) || []).length;
+    let a1 = 0.25 + Math.min(0.60, articleMatches * 0.12) + (trapMatches === 0 && wc >= 40 ? 0.15 : 0);
+    a1 -= trapMatches * 0.18;
+    if (wc < 25) a1 = Math.min(a1, 0.30);
+    a1 = Math.max(0.10, Math.min(1.0, Math.round(a1 * 100) / 100));
+
+    // a2: Comparatives, Superlatives & Dual-Festival Evidence (30%)
+    const compMatches = (lower.match(/\b(hotter|louder|busier|brighter|wetter|quieter|bigger|happier|better|worse|more\s+[a-z]+)\s+than\b/g) || []).length;
+    const supMatches = (lower.match(/\bthe\s+(best|worst|hottest|loudest|busiest|wettest|brightest|most\s+[a-z]+)\b/g) || []).length;
+    const festHits = ["songkran", "loy krathong", "yi peng", "halloween", "rio carnival", "chinese new year", "christmas"].filter(f => lower.includes(f)).length;
+    let a2 = 0.15 + Math.min(0.35, compMatches * 0.18) + Math.min(0.25, supMatches * 0.25) + Math.min(0.25, festHits * 0.125);
+    if (wc < 25) a2 = Math.min(a2, 0.25);
+    a2 = Math.min(1.0, Math.round(a2 * 100) / 100);
+
+    // a3: Cohesion, WH-Questions & Target Length >= 100 words (25%)
+    const transitions = ["because", "however", "while", "although", "for example", "in addition", "therefore", "first", "finally", "in my opinion", "on the other hand"].filter(w => lower.includes(w)).length;
+    const whQuestions = (text.match(/\b(What|When|Where|Who|Why|How)\b[^?!.]*\?/gi) || []).length;
+    const lenRatio = Math.min(1.0, wc / 100);
+    let a3 = (lenRatio * 0.50) + Math.min(0.25, transitions * 0.08) + Math.min(0.25, whQuestions * 0.125);
+    a3 = Math.min(1.0, Math.round(a3 * 100) / 100);
+
+    // a4: Lexical Diversity & Sentence Structure (20%)
+    const words = lower.replace(/[^a-z\s]/g, " ").split(/\s+/).filter(w => w.length >= 3);
+    const uniqueRatio = words.length ? (new Set(words).size / words.length) : 0;
+    const richWords = words.filter(w => w.length >= 7).length;
+    const sentences = text.split(/[.!?]+/).filter(s => s.trim().length > 4).length;
+    let a4 = 0.20 + Math.min(0.35, uniqueRatio * 0.50) + Math.min(0.30, (richWords / 14) * 0.30) + (sentences >= 5 ? 0.15 : sentences * 0.03);
+    if (wc < 20) a4 = Math.min(a4, 0.30);
+    a4 = Math.min(1.0, Math.round(a4 * 100) / 100);
+
+    const composite = Math.round((0.25 * a1 + 0.30 * a2 + 0.25 * a3 + 0.20 * a4) * 100) / 100;
+
+    let pcm = 0;
+    if (composite >= 0.82 && wc >= 90) pcm = 3;
+    else if (composite >= 0.62 && wc >= 60) pcm = 2;
+    else if (composite >= 0.38 && wc >= 25) pcm = 1;
+
+    const unit4Marks = Math.round(composite * 10 * 2) / 2;
+
+    return { wc, a1, a2, a3, a4, composite, pcm, unit4Marks, compMatches, supMatches, whQuestions, trapMatches, festHits, transitions };
+  }
+
+  // =========================================================================
+  // 5. JOINT RASCH MLE ENGINE (DICHOTOMOUS 1PL + PARTIAL CREDIT MODEL)
+  // =========================================================================
+  function pcmProbs(theta, thresholds) {
+    const m = thresholds.length;
+    const raw = [1.0];
+    let cum = 0.0;
+    for (let k = 1; k <= m; k++) {
+      cum += (theta - thresholds[k - 1]);
+      raw.push(Math.exp(Math.max(-30, Math.min(30, cum))));
+    }
+    const denom = raw.reduce((a, b) => a + b, 0);
+    return raw.map(v => v / denom);
+  }
+
+  function estimateRaschTheta(responses) {
+    let theta = 0.0;
+    const priorVar = 6.25; // weak N(0, 2.5^2) prior for finite extreme scores
+    for (let iter = 0; iter < 25; iter++) {
+      let grad = -theta / priorVar;
+      let info = 1.0 / priorVar;
+      for (const r of responses) {
+        if (r.type === "dich") {
+          const x = r.score > 0 ? 1 : 0;
+          const p = 1.0 / (1.0 + Math.exp(-(theta - r.delta)));
+          grad += (x - p);
+          info += p * (1.0 - p);
+        } else {
+          const probs = pcmProbs(theta, r.thresholds);
+          let expected = 0.0, expectedSq = 0.0;
+          for (let k = 0; k < probs.length; k++) {
+            expected += k * probs[k];
+            expectedSq += k * k * probs[k];
+          }
+          const variance = Math.max(1e-6, expectedSq - expected * expected);
+          grad += (r.score - expected);
+          info += variance;
+        }
+      }
+      const step = grad / info;
+      theta = Math.max(-3.5, Math.min(3.5, theta + step));
+      if (Math.abs(step) < 1e-4) break;
+    }
+
+    let fisherInfo = 1.0 / priorVar;
+    for (const r of responses) {
+      if (r.type === "dich") {
+        const p = 1.0 / (1.0 + Math.exp(-(theta - r.delta)));
+        fisherInfo += p * (1.0 - p);
+      } else {
+        const probs = pcmProbs(theta, r.thresholds);
+        let e1 = 0, e2 = 0;
+        for (let k = 0; k < probs.length; k++) { e1 += k * probs[k]; e2 += k * k * probs[k]; }
+        fisherInfo += Math.max(1e-6, e2 - e1 * e1);
+      }
+    }
+    const se = 1.0 / Math.sqrt(fisherInfo);
+    return { theta: Math.round(theta * 100) / 100, se: Math.round(se * 100) / 100 };
+  }
+
+  function mapThetaToPisaCefr(theta) {
+    if (theta >= 1.55) return { level: "L5 · C1", band: "PISA Level 5 · CEFR C1 (Advanced Mediation)" };
+    if (theta >= 0.80) return { level: "L4 · B2+", band: "PISA Level 4 · CEFR B2+ (Strong Bilingual)" };
+    if (theta >= 0.10) return { level: "L3 · B2", band: "PISA Level 3 · CEFR B2 (G8 Bilingual Target)" };
+    if (theta >= -0.70) return { level: "L2 · B1", band: "PISA Level 2 · CEFR B1 (OECD Baseline)" };
+    if (theta >= -1.40) return { level: "L1a · A2", band: "PISA Level 1a · CEFR A2 (Emerging)" };
+    return { level: "<1a · A1", band: "Below Level 1a · Needs Targeted Grammar Scaffolding" };
+  }
+
+  // =========================================================================
+  // 6. FULL GRADING PIPELINE
+  // =========================================================================
+  function evaluateExam() {
+    const s1_1 = getRadioVal("q1_1") === "B" ? 1 : 0;
+    const s1_2 = getRadioVal("q1_2") === "C" ? 1 : 0;
+    const s1_3 = getRadioVal("q1_3") === "B" ? 1 : 0;
+    const s1_4 = getRadioVal("q1_4") === "A" ? 1 : 0;
+    const c1_5 = ($("q1_5_a").value === "A_KRATHONG" ? 1 : 0) + ($("q1_5_b").value === "AN_AMAZING" ? 1 : 0) + ($("q1_5_c").value === "ZERO_LK" ? 1 : 0);
+    const s1_5 = c1_5 === 3 ? 2 : (c1_5 === 2 ? 1 : 0);
+    const u1Marks = s1_1 + s1_2 + s1_3 + s1_4 + s1_5;
+
+    const s2_1 = getRadioVal("q2_1") === "A" ? 1 : 0;
+    const s2_2 = getRadioVal("q2_2") === "B" ? 1 : 0;
+    const s2_3 = getRadioVal("q2_3") === "B" ? 1 : 0;
+    const s2_4 = ($("q2_4_a").value === "VERIFIED" ? 1 : 0) + ($("q2_4_b").value === "REFUTED" ? 1 : 0) + ($("q2_4_c").value === "OPINION" ? 1 : 0);
+    const u2Marks = s2_1 + s2_2 + s2_3 + s2_4;
+
+    const s3_1 = getRadioVal("q3_1") === "B" ? 1 : 0;
+    const s3_2 = getRadioVal("q3_2") === "A" ? 2 : 0;
+    const s3_3 = getRadioVal("q3_3") === "B" ? 2 : 0;
+    const s3_4 = ($("q3_4_a").value === "HOW_DECORATE" ? 1 : 0) + ($("q3_4_b").value === "WHY_POPULAR" ? 1 : 0) + ($("q3_4_c").value === "WHO_LEADS" ? 1 : 0);
+    const u3Marks = s3_1 + s3_2 + s3_3 + s3_4;
+
+    const cer = scoreMediationEssay($("cerInput").value);
+    const u4Marks = cer.unit4Marks;
+    const rawTotal30 = Math.round((u1Marks + u2Marks + u3Marks + u4Marks) * 10) / 10;
+
+    const itemScores = [
+      { ...ITEMS[0], score: s1_1 },
+      { ...ITEMS[1], score: s1_2 },
+      { ...ITEMS[2], score: s1_3 },
+      { ...ITEMS[3], score: s1_4 },
+      { ...ITEMS[4], score: s1_5 },
+      { ...ITEMS[5], score: s2_1 },
+      { ...ITEMS[6], score: s2_2 },
+      { ...ITEMS[7], score: s2_3 },
+      { ...ITEMS[8], score: s2_4 },
+      { ...ITEMS[9], score: s3_1 },
+      { ...ITEMS[10], score: s3_2 > 0 ? 1 : 0 },
+      { ...ITEMS[11], score: s3_3 > 0 ? 1 : 0 },
+      { ...ITEMS[12], score: s3_4 },
+      { ...ITEMS[13], score: cer.pcm }
+    ];
+
+    const rasch = estimateRaschTheta(itemScores);
+    const pisa = mapThetaToPisaCefr(rasch.theta);
+
+    const automated9 = Math.round(((rawTotal30 / 30) * 9.0) * 2) / 2;
+    const rasch9 = Math.max(1.0, Math.min(9.0, 5.0 + rasch.theta * 1.45));
+    const hybrid9 = Math.round((0.65 * automated9 + 0.35 * rasch9) * 10) / 10;
+
+    const totalFlags = state.tabSwitches + state.pasteAttempts;
+    const autoPenalty = -Math.min(2.0, Math.floor(totalFlags / 2) * 0.5);
+    const penalty = state.penaltyOverride !== null ? state.penaltyOverride : autoPenalty;
+
+    const finalModerated9 = Math.max(0.5, Math.min(9.0, Math.round((hybrid9 + state.mfrmAdj + penalty) * 2) / 2));
+    const final30Equiv = Math.round(((finalModerated9 / 9.0) * 30.0) * 10) / 10;
+
+    const strengths = [];
+    if (u1Marks >= 5) strengths.push("accurate control of English articles (a/an/the/Ø) and Thai-L1 error detection in Unit 1");
+    if (u2Marks >= 5) strengths.push("sharp multi-source comparison and fact-vs.-opinion evaluation across Thai and global festivals in Unit 2");
+    if (u3Marks >= 6) strengths.push("strong auxiliary-verb accuracy and critical conflict resolution in Unit 3 WH-questions");
+    if (cer.wc >= 100 && cer.a2 >= 0.75) strengths.push(`fluent cultural mediation writing (${cer.wc} words) integrating comparatives, superlatives, and inquiry questions`);
+    if (strengths.length === 0) strengths.push("steady engagement with authentic PISA festival texts and bilingual grammar scaffolding");
+
+    const feedbackText = `Great work, ${state.candidate.name || "Student"}! Your assessment profile shows ${strengths.join("; ")}. Your Joint Rasch ability estimate (θ = ${rasch.theta.toFixed(2)} logits) places you at ${pisa.band}.`;
+
+    const fixes = [];
+    if (u1Marks < 5 || cer.trapMatches > 0) {
+      fixes.push(`<strong>Lock In Article &amp; Zero-Article Rules:</strong> Watch out for Thai-L1 traps—use <em>Ø Songkran</em> (no 'the' before standalone holidays), <em>an hour / a uniform</em> by opening sound, and <em>a/the</em> before singular countable nouns like <em>a krathong</em>.`);
+    } else {
+      fixes.push(`<strong>Polish First → Second Mention Flow:</strong> Keep introducing new singular nouns with <em>a/an</em> and switching cleanly to <em>the</em> on second mention across multi-paragraph writing.`);
+    }
+    if (u2Marks < 5 || cer.compMatches < 2 || cer.supMatches < 1) {
+      fixes.push(`<strong>Balance Comparatives &amp; Superlatives:</strong> Count the items—use <em>comparative + than</em> for 2 festivals (<em>hotter than, more colorful than</em>) and <em>the + superlative</em> for 3+ (<em>the busiest, the best</em>), avoiding double forms like <em>more better</em>.`);
+    } else {
+      fixes.push(`<strong>Elevate Comparative Evidence:</strong> Pair your comparatives with concrete data cues (crowd size, temperature, or traditions) to distinguish verifiable facts from personal opinions.`);
+    }
+    if (u3Marks < 6 || cer.whQuestions < 2) {
+      fixes.push(`<strong>Never Drop the Auxiliary in WH-Questions:</strong> Follow the 4-step order (<em>WH-word + do/does/is + Subject + Base Verb</em>) and make sure your Unit 4 mediation closes with 2 complete WH-questions.`);
+    } else if (cer.wc < 100) {
+      fixes.push(`<strong>Expand Mediation Depth:</strong> Your Unit 4 response is ${cer.wc} words (target ≥ 100 words). Add one more cultural detail comparing Thai and international celebrations.`);
+    } else {
+      fixes.push(`<strong>Bridge to Live Speaking (PISA 2025 FLA):</strong> Practice delivering your written comparison aloud in 60–90 seconds for the <em>Festival Showdown</em> speaking task with natural stress on comparative phrases.`);
+    }
+
+    return {
+      u1Marks, u2Marks, u3Marks, u4Marks, rawTotal30,
+      cer, itemScores, rasch, pisa,
+      automated9, hybrid9, penalty, totalFlags,
+      mfrmAdj: state.mfrmAdj, finalModerated9, final30Equiv,
+      feedbackText, fixes,
+      identity: {
+        id1: $("id_1").value || "—",
+        id2: $("id_2").value || "—",
+        id3: $("id_3").value || "Not selected"
+      },
+      timestamp: new Date().toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })
+    };
+  }
+
+  // =========================================================================
+  // 7. SVG ANALYTICS (WRIGHT MAP + CRISP-AI 4-ATTRIBUTE CHART)
+  // =========================================================================
+  function renderWrightMapSvg(report) {
+    const W = 440, H = 250;
+    const minL = -2.0, maxL = 2.2;
+    const yOf = (val) => {
+      const clamped = Math.max(minL, Math.min(maxL, val));
+      return 218 - ((clamped - minL) / (maxL - minL)) * 186;
+    };
+    const ty = yOf(report.rasch.theta);
+
+    let grid = "";
+    [-2, -1, 0, 1, 2].forEach(v => {
+      const y = yOf(v);
+      grid += `<line x1="56" y1="${y}" x2="${W - 18}" y2="${y}" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+        <text x="48" y="${y + 4}" font-size="10.5" fill="#475569" text-anchor="end">${v > 0 ? "+" + v : v}</text>`;
+    });
+
+    let dots = "";
+    report.itemScores.forEach((it, idx) => {
+      const x = 86 + idx * 24;
+      const y = yOf(it.delta);
+      const mastered = it.type === "dich" ? it.score > 0 : it.score >= Math.ceil(it.max * 0.65);
+      const fill = mastered ? "#0F766E" : "#B91C1C";
+      dots += `<circle cx="${x}" cy="${y}" r="5.5" fill="${fill}" stroke="#FFFFFF" stroke-width="1.2">
+        <title>${it.label} (δ=${it.delta.toFixed(2)}, score=${it.score}/${it.max})</title>
+      </circle>
+      <text x="${x}" y="236" font-size="9" fill="#475569" text-anchor="middle">${idx + 1}</text>`;
+    });
+
+    return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
+      <rect x="0" y="0" width="${W}" height="${H}" fill="#FFFFFF" rx="6"/>
+      ${grid}
+      <line x1="56" y1="24" x2="56" y2="220" stroke="#141E3C" stroke-width="1.6"/>
+      <line x1="56" y1="220" x2="${W - 18}" y2="220" stroke="#141E3C" stroke-width="1.6"/>
+      <line x1="56" y1="${ty}" x2="${W - 18}" y2="${ty}" stroke="#1D4ED8" stroke-width="2.4" stroke-dasharray="6,3"/>
+      <rect x="62" y="${Math.max(18, ty - 18)}" width="132" height="17" rx="4" fill="#1D4ED8"/>
+      <text x="128" y="${Math.max(30, ty - 6)}" font-size="10.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Student θ = ${report.rasch.theta.toFixed(2)}</text>
+      ${dots}
+      <text x="18" y="122" font-size="11" font-weight="bold" fill="#141E3C" text-anchor="middle" transform="rotate(-90 18 122)">Logits (θ / δ)</text>
+      <circle cx="255" cy="16" r="4.5" fill="#0F766E"/><text x="264" y="20" font-size="10" fill="#1E293B">Mastered</text>
+      <circle cx="330" cy="16" r="4.5" fill="#B91C1C"/><text x="339" y="20" font-size="10" fill="#1E293B">Needs Growth</text>
+    </svg>`;
+  }
+
+  function renderAttrChartSvg(report) {
+    const W = 440, H = 250;
+    const attrs = [
+      { label: "a1: Articles\n(25%)", val: report.cer.a1, bench: 0.75 },
+      { label: "a2: Comp/Sup\n(30%)", val: report.cer.a2, bench: 0.75 },
+      { label: "a3: WH/Len\n(25%)", val: report.cer.a3, bench: 0.75 },
+      { label: "a4: Register\n(20%)", val: report.cer.a4, bench: 0.75 }
+    ];
+    const yOf = (v) => 206 - v * 165;
+    let bars = "";
+    attrs.forEach((a, i) => {
+      const gx = 78 + i * 88;
+      const sy = yOf(a.val), sh = Math.max(2, 206 - sy);
+      const by = yOf(a.bench), bh = 206 - by;
+      const lines = a.label.split("\n");
+      bars += `
+        <rect x="${gx}" y="${sy}" width="28" height="${sh}" rx="4" fill="#1D4ED8"/>
+        <text x="${gx + 14}" y="${sy - 5}" font-size="10.5" font-weight="bold" fill="#1D4ED8" text-anchor="middle">${a.val.toFixed(2)}</text>
+        <rect x="${gx + 32}" y="${by}" width="24" height="${bh}" rx="4" fill="#D97706" opacity="0.85"/>
+        <text x="${gx + 28}" y="223" font-size="10" font-weight="bold" fill="#141E3C" text-anchor="middle">${lines[0]}</text>
+        <text x="${gx + 28}" y="236" font-size="9.5" fill="#475569" text-anchor="middle">${lines[1]}</text>`;
+    });
+    return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
+      <rect x="0" y="0" width="${W}" height="${H}" fill="#FFFFFF" rx="6"/>
+      <line x1="50" y1="${yOf(1.0)}" x2="${W - 18}" y2="${yOf(1.0)}" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+      <line x1="50" y1="${yOf(0.5)}" x2="${W - 18}" y2="${yOf(0.5)}" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+      <line x1="50" y1="34" x2="50" y2="206" stroke="#141E3C" stroke-width="1.6"/>
+      <line x1="50" y1="206" x2="${W - 18}" y2="206" stroke="#141E3C" stroke-width="1.6"/>
+      <text x="42" y="${yOf(1.0) + 4}" font-size="10" fill="#475569" text-anchor="end">1.0</text>
+      <text x="42" y="${yOf(0.5) + 4}" font-size="10" fill="#475569" text-anchor="end">0.5</text>
+      <text x="42" y="210" font-size="10" fill="#475569" text-anchor="end">0.0</text>
+      ${bars}
+      <rect x="190" y="10" width="12" height="10" rx="2" fill="#1D4ED8"/><text x="207" y="19" font-size="10.5" fill="#1E293B">Student</text>
+      <rect x="270" y="10" width="12" height="10" rx="2" fill="#D97706"/><text x="287" y="19" font-size="10.5" fill="#1E293B">G8 Benchmark (0.75)</text>
+    </svg>`;
+  }
+
+  function renderReport(report) {
+    state.lastReport = report;
+    $("repMetaLine").textContent = `Student: ${state.candidate.name || "Unnamed"} (${state.candidate.id || "No ID"}) · ${state.candidate.cls} · ${report.timestamp}`;
+    $("repFinalHeadline").textContent = `${report.finalModerated9.toFixed(1)} / 9.0`;
+    $("repThirtyHeadline").textContent = `${report.final30Equiv.toFixed(1)} / 30.0 Marks (Raw: ${report.rawTotal30.toFixed(1)})`;
+
+    $("kpiTheta").textContent = `${report.rasch.theta >= 0 ? "+" : ""}${report.rasch.theta.toFixed(2)}`;
+    $("kpiSe").textContent = `SE(θ) = ±${report.rasch.se.toFixed(2)} logits`;
+    $("kpiPisa").textContent = report.pisa.level;
+    $("kpiPisaBand").textContent = report.pisa.band;
+    $("kpiHybrid").textContent = `${report.hybrid9.toFixed(1)} / 9.0`;
+    $("kpiPcm").textContent = `Auto: ${report.automated9.toFixed(1)} · Unit 4 PCM: ${report.cer.pcm}/3`;
+    $("kpiMod").textContent = `Adj: ${report.mfrmAdj >= 0 ? "+" : ""}${report.mfrmAdj.toFixed(1)}`;
+    $("kpiIntegrity").textContent = `Flags: ${report.totalFlags} · Pen: ${report.penalty.toFixed(1)} · Speak: ${state.speakingScore.split(" ")[0]}`;
+
+    $("wrightMapContainer").innerHTML = renderWrightMapSvg(report);
+    $("attrChartContainer").innerHTML = renderAttrChartSvg(report);
+
+    const statusBadge = (score, max) => {
+      const pct = score / max;
+      if (pct >= 0.80) return `<span class="tag tag-teal">Mastered (${Math.round(pct * 100)}%)</span>`;
+      if (pct >= 0.55) return `<span class="tag tag-light">Developing (${Math.round(pct * 100)}%)</span>`;
+      return `<span class="tag tag-amber">Needs Support (${Math.round(pct * 100)}%)</span>`;
+    };
+
+    $("compTableBody").innerHTML = `
+      <tr>
+        <td><strong>Unit 1: Loy Krathong Editor</strong><br><span style="color:var(--muted);font-size:12px;">PISA: Locate Info &amp; Reflect on Form</span></td>
+        <td>Articles (a/an/the/Ø)<br><span style="color:var(--muted);font-size:12px;">K-S-A: Knowledge · Bloom: Understand/Apply</span></td>
+        <td><strong>${report.u1Marks} / 6</strong></td>
+        <td>Dichotomous + PCM (0–2)</td>
+        <td>${statusBadge(report.u1Marks, 6)}</td>
+      </tr>
+      <tr>
+        <td><strong>Unit 2: Festival Showdown</strong><br><span style="color:var(--muted);font-size:12px;">PISA: Understand &amp; Integrate Multi-Source</span></td>
+        <td>Comparatives &amp; Superlatives<br><span style="color:var(--muted);font-size:12px;">K-S-A: Skills · Bloom: Analyze</span></td>
+        <td><strong>${report.u2Marks} / 6</strong></td>
+        <td>Dichotomous + PCM (0–3)</td>
+        <td>${statusBadge(report.u2Marks, 6)}</td>
+      </tr>
+      <tr>
+        <td><strong>Unit 3: Yi Peng Press Brief</strong><br><span style="color:var(--muted);font-size:12px;">PISA: Evaluate Conflict &amp; Credibility</span></td>
+        <td>WH-Questions &amp; Auxiliaries<br><span style="color:var(--muted);font-size:12px;">K-S-A: Skills/Attitude · Bloom: Evaluate</span></td>
+        <td><strong>${report.u3Marks} / 8</strong></td>
+        <td>Dichotomous + PCM (0–3)</td>
+        <td>${statusBadge(report.u3Marks, 8)}</td>
+      </tr>
+      <tr>
+        <td><strong>Unit 4: Cultural Mediation</strong><br><span style="color:var(--muted);font-size:12px;">PISA 2025 FLA Synthesis &amp; Mediation</span></td>
+        <td>Integrated Unit 6 Writing (${report.cer.wc}w)<br><span style="color:var(--muted);font-size:12px;">K-S-A: Attitude/Synthesis · Bloom: Create</span></td>
+        <td><strong>${report.u4Marks.toFixed(1)} / 10</strong></td>
+        <td>CRISP-AI + PCM (${report.cer.pcm}/3)</td>
+        <td>${statusBadge(report.u4Marks, 10)}</td>
+      </tr>
+    `;
+
+    $("crispTableBody").innerHTML = `
+      <tr><td><strong>a1: Article Precision &amp; L1 Trap Avoidance</strong></td><td>25% (0.00–1.00)</td><td><strong>${report.cer.a1.toFixed(2)}</strong></td><td>0.75</td><td>Thai-L1 article traps detected: ${report.cer.trapMatches}</td></tr>
+      <tr><td><strong>a2: Comparatives, Superlatives &amp; Evidence</strong></td><td>30% (0.00–1.00)</td><td><strong>${report.cer.a2.toFixed(2)}</strong></td><td>0.75</td><td>Comparatives: ${report.cer.compMatches} · Superlatives: ${report.cer.supMatches} · Festivals: ${report.cer.festHits}</td></tr>
+      <tr><td><strong>a3: Cohesion, WH-Questions &amp; Length</strong></td><td>25% (0.00–1.00)</td><td><strong>${report.cer.a3.toFixed(2)}</strong></td><td>0.75</td><td>Words: ${report.cer.wc}/100 · WH-Questions: ${report.cer.whQuestions} · Transitions: ${report.cer.transitions}</td></tr>
+      <tr><td><strong>a4: Lexical Diversity &amp; Academic Register</strong></td><td>20% (0.00–1.00)</td><td><strong>${report.cer.a4.toFixed(2)}</strong></td><td>0.75</td><td>Vocabulary variety &amp; sentence control calibrated for G8</td></tr>
+      <tr><td><strong>Composite, Speaking &amp; MFRM Moderation</strong></td><td>9-Point / Logits</td><td><strong>${report.finalModerated9.toFixed(1)} / 9.0</strong></td><td>≥ 6.0 / 9.0</td><td>Composite ${report.cer.composite.toFixed(2)} · θ=${report.rasch.theta.toFixed(2)} · Speaking: ${state.speakingScore}${state.modNote ? " · Note: " + state.modNote : ""}</td></tr>
+    `;
+
+    $("repStrengths").textContent = report.feedbackText;
+    $("repFixes").innerHTML = report.fixes.map(f => `<li style="margin-bottom:5px;">${f}</li>`).join("");
+    $("repIdentityFooter").textContent = `FLA Profile — Compare Confidence: ${report.identity.id1}/4 · WH-Interview: ${report.identity.id2}/4 · Showdown Pair: ${report.identity.id3}`;
+  }
+
+  // =========================================================================
+  // 8. WORD (.DOC) & CSV EXPORT
+  // =========================================================================
+  function downloadWordReport() {
+    if (!state.lastReport) return;
+    const r = state.lastReport;
+    const safeName = (state.candidate.name || "Grade8_Student").replace(/[^a-zA-Z0-9_-]/g, "_");
+    const html = `
+      <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+      <head><meta charset="utf-8"><title>PISA English Unit 6 Grading Report</title>
+      <style>
+        body { font-family: "Times New Roman", serif; font-size: 10.5pt; color: #1E293B; }
+        h1 { font-size: 15pt; color: #141E3C; margin-bottom: 4pt; }
+        h2 { font-size: 11.5pt; color: #1D4ED8; margin-top: 10pt; margin-bottom: 4pt; }
+        table { width: 100%; border-collapse: collapse; margin: 6pt 0; font-size: 9.5pt; }
+        th { background: #141E3C; color: #FFFFFF; padding: 5pt; text-align: left; }
+        td { border: 1px solid #CBD5E1; padding: 5pt; }
+        .box { border-left: 4pt solid #0F766E; background: #F0FDFA; padding: 7pt; margin: 7pt 0; }
+        .fix { border-left: 4pt solid #B45309; background: #FFFBEB; padding: 7pt; margin: 7pt 0; }
+      </style></head>
+      <body>
+        <h1>PISA English CBA — Unit 6: Festival Individual Grading Report (Grade 8)</h1>
+        <p><strong>Student:</strong> ${state.candidate.name || "Unnamed"} (${state.candidate.id || "No ID"}) | <strong>Course:</strong> ${state.candidate.cls} | <strong>Date:</strong> ${r.timestamp}</p>
+        <table>
+          <tr><th>Final Moderated (/9.0)</th><th>30-Mark Equiv.</th><th>Rasch θ (logits)</th><th>PISA / CEFR</th><th>Hybrid AI (/9.0)</th><th>Speaking &amp; MFRM</th></tr>
+          <tr><td><strong>${r.finalModerated9.toFixed(1)} / 9.0</strong></td><td><strong>${r.final30Equiv.toFixed(1)} / 30</strong></td><td>${r.rasch.theta.toFixed(2)} (±${r.rasch.se.toFixed(2)})</td><td>${r.pisa.level}</td><td>${r.hybrid9.toFixed(1)} / 9.0</td><td>Speak: ${state.speakingScore} | Flags: ${r.totalFlags}, Adj: ${r.mfrmAdj.toFixed(1)}</td></tr>
+        </table>
+        <h2>1. PISA Cognitive KPI &amp; Unit 6 Grammar Breakdown</h2>
+        <table>
+          <tr><th>Unit</th><th>PISA Cognitive KPI &amp; Grammar</th><th>Raw Score</th><th>Rasch Model</th></tr>
+          <tr><td>Unit 1: Loy Krathong Editor</td><td>Locate Info · Articles (a/an/the/Ø)</td><td>${r.u1Marks} / 6</td><td>Dichotomous + PCM (0–2)</td></tr>
+          <tr><td>Unit 2: Festival Showdown</td><td>Understand · Comparatives &amp; Superlatives</td><td>${r.u2Marks} / 6</td><td>Dichotomous + PCM (0–3)</td></tr>
+          <tr><td>Unit 3: Yi Peng Press Brief</td><td>Evaluate · WH-Questions &amp; Auxiliaries</td><td>${r.u3Marks} / 8</td><td>Dichotomous + PCM (0–3)</td></tr>
+          <tr><td>Unit 4: Cultural Mediation</td><td>PISA 2025 FLA Synthesis (${r.cer.wc} words)</td><td>${r.u4Marks.toFixed(1)} / 10</td><td>CRISP-AI + PCM (${r.cer.pcm}/3)</td></tr>
+        </table>
+        <h2>2. CRISP-AI 4-Attribute Rubric (Unit 4 Writing)</h2>
+        <table>
+          <tr><th>a1 Articles (25%)</th><th>a2 Comp/Sup (30%)</th><th>a3 WH/Len (25%)</th><th>a4 Register (20%)</th><th>Weighted Composite</th></tr>
+          <tr><td>${r.cer.a1.toFixed(2)}</td><td>${r.cer.a2.toFixed(2)}</td><td>${r.cer.a3.toFixed(2)}</td><td>${r.cer.a4.toFixed(2)}</td><td><strong>${r.cer.composite.toFixed(2)}</strong></td></tr>
+        </table>
+        <div class="box"><strong>Strengths &amp; Encouraging Feedback:</strong> ${r.feedbackText}</div>
+        <div class="fix"><strong>3 Specific Grammar &amp; PISA Reading Fixes:</strong><ol>${r.fixes.map(f => `<li>${f}</li>`).join("")}</ol></div>
+        <p style="font-size:8.5pt;color:#475569;">Aligned to Smart World 2 Unit 6 (E22102), OECD PISA Reading Literacy Framework, PISA 2025 Foreign Language Assessment (CEFR), and IPST Thailand | Joint Rasch MLE &amp; MFRM Moderation Engine.</p>
+      </body></html>`;
+    const blob = new Blob(["\ufeff", html], { type: "application/msword" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `PISA_Unit6_Festival_G8_Report_${safeName}.doc`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast("Downloaded 1-page Times New Roman Word Grading Report (.doc).");
+  }
+
+  function downloadCsvRow() {
+    if (!state.lastReport) return;
+    const r = state.lastReport;
+    const headers = [
+      "Student_ID", "Student_Name", "Course", "U1_Articles_6", "U2_CompSup_6", "U3_WHQ_8", "U4_Mediation_10",
+      "Raw_Total_30", "U4_Words", "a1_Articles", "a2_CompSup", "a3_WH_Len", "a4_Register", "CRISP_Composite",
+      "Automated_9", "U4_PCM_0_3", "Rasch_Theta_Logits", "Rasch_SE", "PISA_CEFR_Band", "Hybrid_AI_9",
+      "Integrity_Flags", "Integrity_Penalty", "MFRM_Adj", "Speaking_Rubric", "Final_Moderated_9", "Final_30_Equiv"
+    ];
+    const row = [
+      state.candidate.id || "NoID", state.candidate.name || "Unnamed", state.candidate.cls,
+      r.u1Marks, r.u2Marks, r.u3Marks, r.u4Marks, r.rawTotal30, r.cer.wc,
+      r.cer.a1, r.cer.a2, r.cer.a3, r.cer.a4, r.cer.composite,
+      r.automated9, r.cer.pcm, r.rasch.theta, r.rasch.se, r.pisa.level, r.hybrid9,
+      r.totalFlags, r.penalty, r.mfrmAdj, state.speakingScore, r.finalModerated9, r.final30Equiv
+    ].map(v => `"${String(v).replace(/"/g, '""')}"`);
+    const csv = headers.join(",") + "\n" + row.join(",") + "\n";
+    const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `PISA_Unit6_G8_Rasch_Row_${(state.candidate.name || "Student").replace(/[^a-zA-Z0-9_-]/g, "_")}.csv`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast("Exported 26-column CSV row ready for Google Sheets tracker.");
+  }
+
+  // =========================================================================
+  // 9. EXAM FLOW & SAMPLE DEMO LOADER
+  // =========================================================================
+  function startExam() {
+    const name = $("inpName").value.trim();
+    const id = $("inpId").value.trim();
+    if (!name) {
+      showToast("Please enter the Student Name before starting.");
+      $("inpName").focus();
+      return;
+    }
+    state.candidate = { name, id: id || "E22102-G8", cls: $("inpClass").value.trim() || "Grade 8 (M.2) · English 4 (E22102)" };
+    state.started = true;
+    state.submitted = false;
+    state.secondsLeft = 45 * 60;
+    state.tabSwitches = 0;
+    state.pasteAttempts = 0;
+    state.mfrmAdj = 0.0;
+    state.penaltyOverride = null;
+    state.speakingScore = "Not Scored";
+    state.modNote = "";
+
+    $("examCandidateLabel").textContent = `Candidate: ${state.candidate.name} (${state.candidate.id})`;
+    $("viewStart").classList.add("hidden");
+    $("viewReport").classList.add("hidden");
+    $("viewExam").classList.remove("hidden");
+    $("timerPill").classList.remove("hidden");
+    $("integrityPill").classList.remove("hidden");
+    updateIntegrityUI();
+    updateProgress();
+    switchUnit(1);
+
+    clearInterval(state.timerId);
+    $("timerPill").classList.remove("warn");
+    $("timerPill").textContent = formatTime(state.secondsLeft);
+    state.timerId = setInterval(() => {
+      state.secondsLeft--;
+      $("timerPill").textContent = formatTime(Math.max(0, state.secondsLeft));
+      if (state.secondsLeft <= 300) $("timerPill").classList.add("warn");
+      if (state.secondsLeft <= 0) {
+        clearInterval(state.timerId);
+        finishExam();
+      }
+    }, 1000);
+  }
+
+  function finishExam() {
+    clearInterval(state.timerId);
+    state.submitted = true;
+    const report = evaluateExam();
+    renderReport(report);
+    $("viewStart").classList.add("hidden");
+    $("viewExam").classList.add("hidden");
+    $("viewReport").classList.remove("hidden");
+    $("timerPill").classList.add("hidden");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    showToast("Joint Rasch MLE + CRISP-AI Grading Report generated!");
+  }
+
+  function loadDemoStudent() {
+    $("inpName").value = "Pawin (Sample Preview)";
+    $("inpId").value = "E22102-G8";
+    $("inpClass").value = "Grade 8 (M.2) · English 4 (E22102)";
+    state.candidate = { name: "Pawin (Sample Preview)", id: "E22102-G8", cls: "Grade 8 (M.2) · English 4 (E22102)" };
+    state.tabSwitches = 0;
+    state.pasteAttempts = 0;
+    state.mfrmAdj = 0.0;
+    state.penaltyOverride = null;
+    state.speakingScore = "4/5 (B2 Clear Comparisons & WH-Qs)";
+    state.modNote = "Sample preview attempt demonstrating Rasch + CRISP-AI report.";
+
+    const setRadio = (n, v) => {
+      const el = document.querySelector(`input[name="${n}"][value="${v}"]`);
+      if (el) {
+        el.checked = true;
+        const group = el.closest(".opt-list");
+        if (group) group.querySelectorAll(".opt-item").forEach(l => l.classList.remove("selected"));
+        el.closest(".opt-item").classList.add("selected");
+      }
+    };
+    setRadio("q1_1", "B"); setRadio("q1_2", "C"); setRadio("q1_3", "B"); setRadio("q1_4", "A");
+    $("q1_5_a").value = "A_KRATHONG"; $("q1_5_b").value = "AN_AMAZING"; $("q1_5_c").value = "ZERO_LK";
+    setRadio("q2_1", "A"); setRadio("q2_2", "B"); setRadio("q2_3", "B");
+    $("q2_4_a").value = "VERIFIED"; $("q2_4_b").value = "REFUTED"; $("q2_4_c").value = "OPINION";
+    setRadio("q3_1", "B"); setRadio("q3_2", "A"); setRadio("q3_3", "B");
+    $("q3_4_a").value = "HOW_DECORATE"; $("q3_4_b").value = "WHY_POPULAR"; $("q3_4_c").value = "WHO_LEADS";
+
+    $("cerInput").value =
+      "If you visit Thailand for the first time, I strongly recommend Songkran because it is an unforgettable celebration of water, family, and Thai culture. " +
+      "In April, Songkran is hotter than Loy Krathong and much louder than Yi Peng, while Rio Carnival is busier than both Thai celebrations. " +
+      "However, for travelers who love street food and joyful water parades, Songkran is the most exciting festival in Thailand, and mango sticky rice is the best dessert to try after a sunny afternoon. " +
+      "On the other hand, Loy Krathong offers a peaceful evening where we float a handmade krathong on the Chao Phraya River under the full moon. " +
+      "What kind of festival activities do you enjoy most in your country? When do you plan to travel to Thailand?";
+
+    $("id_1").value = "4";
+    $("id_2").value = "4";
+    $("id_3").value = "Songkran vs. Halloween";
+    finishExam();
+  }
+
+  // =========================================================================
+  // 10. EVENT LISTENERS
+  // =========================================================================
+  $("btnStartExam").addEventListener("click", startExam);
+  $("btnLoadDemo").addEventListener("click", loadDemoStudent);
+
+  document.querySelectorAll(".unit-tab").forEach(btn => {
+    btn.addEventListener("click", () => switchUnit(Number(btn.dataset.unit)));
+  });
+  document.querySelectorAll("[data-goto]").forEach(btn => {
+    btn.addEventListener("click", () => switchUnit(Number(btn.dataset.goto)));
+  });
+
+  document.querySelectorAll(".opt-list input[type='radio']").forEach(radio => {
+    radio.addEventListener("change", (e) => {
+      const group = e.target.closest(".opt-list");
+      group.querySelectorAll(".opt-item").forEach(lbl => lbl.classList.remove("selected"));
+      e.target.closest(".opt-item").classList.add("selected");
+      updateProgress();
+    });
+  });
+
+  document.querySelectorAll("select").forEach(sel => {
+    sel.addEventListener("change", updateProgress);
+  });
+
+  $("cerInput").addEventListener("input", updateProgress);
+  $("cerInput").addEventListener("paste", () => {
+    if (state.started && !state.submitted) {
+      state.pasteAttempts++;
+      updateIntegrityUI();
+      showToast("Paste attempt logged by Integrity Monitor.");
+    }
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden && state.started && !state.submitted) {
+      state.tabSwitches++;
+      updateIntegrityUI();
+    }
+  });
+
+  $("btnToggleThai").addEventListener("click", () => {
+    state.showThai = !state.showThai;
+    document.querySelectorAll(".th-hint").forEach(el => el.classList.toggle("hidden", !state.showThai));
+    $("btnToggleThai").textContent = `🇹🇭 Toggle Thai Scaffolds: ${state.showThai ? "ON" : "OFF"}`;
+  });
+
+  $("btnGlossary").addEventListener("click", () => openGlossary(null));
+  $("btnCloseGlossary").addEventListener("click", () => $("glossaryBackdrop").classList.add("hidden"));
+  $("glossaryBackdrop").addEventListener("click", (e) => {
+    if (e.target === $("glossaryBackdrop")) $("glossaryBackdrop").classList.add("hidden");
+  });
+  document.querySelectorAll(".gloss-term").forEach(el => {
+    el.addEventListener("click", () => openGlossary(el.dataset.term));
+  });
+
+  $("btnFullscreen").addEventListener("click", () => {
+    try {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+      else document.exitFullscreen();
+    } catch (err) {
+      showToast("Fullscreen toggle is controlled by your browser window.");
+    }
+  });
+
+  function openSubmitModal() {
+    const wc = countWords($("cerInput").value);
+    $("modalTitle").textContent = "Submit PISA English Exam?";
+    $("modalBody").textContent =
+      `You are about to submit the exam for ${state.candidate.name || "Candidate"}. ` +
+      `Unit 4 Mediation Word Count: ${wc} words (target ≥ 100). Once submitted, the Joint Rasch MLE & CRISP-AI Grading Report will be generated immediately.`;
+    $("confirmBackdrop").classList.remove("hidden");
+  }
+  $("btnSubmitExam").addEventListener("click", openSubmitModal);
+  $("btnSubmitBottom").addEventListener("click", openSubmitModal);
+  $("btnModalCancel").addEventListener("click", () => $("confirmBackdrop").classList.add("hidden"));
+  $("btnModalConfirm").addEventListener("click", () => {
+    $("confirmBackdrop").classList.add("hidden");
+    finishExam();
+  });
+
+  $("btnDownloadDoc").addEventListener("click", downloadWordReport);
+  $("btnDownloadCsv").addEventListener("click", downloadCsvRow);
+  $("btnPrintPdf").addEventListener("click", () => window.print());
+  $("btnRetake").addEventListener("click", () => {
+    clearInterval(state.timerId);
+    state.started = false;
+    state.submitted = false;
+    $("viewReport").classList.add("hidden");
+    $("viewExam").classList.add("hidden");
+    $("viewStart").classList.remove("hidden");
+    $("timerPill").classList.add("hidden");
+    $("integrityPill").classList.add("hidden");
+    $("modPanel").classList.add("hidden");
+  });
+
+  $("btnOpenModeration").addEventListener("click", () => {
+    $("modPanel").classList.toggle("hidden");
+  });
+  $("btnUnlockMod").addEventListener("click", () => {
+    const pass = $("modPassInput").value.trim();
+    if (pass === "SMBP2026" || pass === "PAWIN2026") {
+      $("modLockRow").classList.add("hidden");
+      $("modControls").classList.remove("hidden");
+      showToast("Teacher MFRM & Speaking Moderation Panel unlocked.");
+    } else {
+      showToast("Incorrect passcode. Default teacher passcode: SMBP2026");
+    }
+  });
+  $("btnApplyMod").addEventListener("click", () => {
+    const adj = parseFloat($("modAdjInput").value);
+    const pen = parseFloat($("modPenInput").value);
+    state.mfrmAdj = isNaN(adj) ? 0.0 : Math.max(-3.0, Math.min(1.0, adj));
+    state.penaltyOverride = isNaN(pen) ? 0.0 : Math.max(-2.0, Math.min(0.0, pen));
+    state.speakingScore = $("modSpeakInput").value;
+    state.modNote = $("modNoteInput").value.trim();
+    renderReport(evaluateExam());
+    showToast("Applied MFRM & Speaking Moderation and refreshed report.");
+  });
+
+  renderGlossary(null);
+})();
+</script>
+</body>
+</html>
